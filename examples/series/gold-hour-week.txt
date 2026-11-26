@@ -1,6 +1,6 @@
 # one line = one picture. "id | what to draw". The style sheet adds the look, light and colours.
 monday-pour | hands pouring hot water over a ceramic coffee dripper on a wooden counter
-tuesday-beans | a linen bag of coffee beans spilling onto a wooden table, a small brass scoop
+tuesday-beans | top-down close-up of freshly roasted coffee beans on a linen cloth, a small brass scoop
 wednesday-window | an empty cafe window seat with a cup of latte and an open notebook
 thursday-pastry | a plate of two butter croissants next to a cup of black coffee
-friday-door | the glass front door of a small cafe at opening time, a potted olive tree beside it
+friday-door | inside the cafe at opening time, close-up of a brass door handle and olive leaves, the street outside out of focus

@@ -27,39 +27,39 @@ npx github:wonseokjung/connect-ai-image install-skill
 
 ## 스킬
 
-전부 제 맥 스튜디오에서 실제로 돌려서 나온 결과예요. 그림 밑에 크기, 어떤 엔진이 그렸는지, 몇 초 걸렸는지가 다 적혀 있어요.
+전부 제 맥(Apple M5 Max, 64GB) 두 대에서 실제로 돌려서 나온 결과예요. 그림 밑에 크기, 어떤 엔진이 그렸는지, 몇 초 걸렸는지가 다 적혀 있어요.
 
 <table>
 <tr>
-<td colspan="2" valign="top"><img src="docs/showcase/all-sizes.jpg" width="100%" alt="한 문장으로 플랫폼마다"><br><b>한 문장으로 플랫폼마다</b><br><sub>"책상 위 스탠드 불빛, 노트랑 노트북." 이 한 문장으로 9가지 크기 그림이 나와요. 비율마다 한 장씩 새로 그리고, 같은 비율은 한 장을 나눠 써요. 그래서 그림이 억지로 잘리지 않아요.</sub></td>
+<td colspan="2" valign="top"><img src="docs/showcase/all-sizes.jpg" width="100%" alt="한 문장으로 플랫폼마다"><br><b>한 문장으로 플랫폼마다</b><br><sub>"책상 위 스탠드 불빛, 노트랑 노트북." 이 한 문장으로 9가지 크기 그림이 나와요. 비율마다 한 장씩 새로 그리고, 같은 비율은 한 장을 같이 써요. 크기를 딱 맞출 때 가장자리만 조금 잘려요.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="docs/showcase/series.jpg" width="100%" alt="브랜드 시리즈"><br><b>브랜드 시리즈</b><br><sub>색이랑 빛을 정해 둔 스타일 시트 하나로 월요일부터 금요일까지 다섯 장을 그려요. 한 세트처럼 맞아요. 가게(Gold Hour Coffee)는 실제로 없는 가상 가게예요.</sub></td>
-<td width="50%" valign="top"><img src="docs/showcase/character.jpg" width="100%" alt="캐릭터 시트"><br><b>캐릭터 시트</b><br><sub>가상 인물 하나로 시트를 먼저 그리고, 그 시트를 보면서 장면마다 그려요. 얼굴, 머리, 앞치마가 장면이 바뀌어도 그대로예요. 실제 사람은 안 그려요.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/character.jpg" width="100%" alt="캐릭터 시트"><br><b>캐릭터 시트</b><br><sub>가상 인물 하나로 시트를 먼저 그리고, 그 시트를 보면서 장면마다 그려요. 장면이 바뀌어도 얼굴, 머리, 앞치마가 거의 그대로 가요. 다시 그리는 거라 조금씩은 달라져요. 실제 사람은 안 그려요.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/showcase/restyle.jpg" width="100%" alt="스타일 바꾸기"><br><b>스타일 바꾸기</b><br><sub>내 그림 구도는 그대로 두고 느낌만 바꿔요. 이건 종이 공예 스타일이에요.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/restyle.jpg" width="100%" alt="스타일 바꾸기"><br><b>스타일 바꾸기</b><br><sub>내 그림을 참고해서 느낌만 바꿔 다시 그려요. 구도는 거의 그대로 가요. 이건 종이 공예 스타일이에요.</sub></td>
 <td width="50%" valign="top"><img src="docs/showcase/extend.jpg" width="100%" alt="다른 크기로"><br><b>다른 크기로</b><br><sub>크기만 바꿀 때는 AI 없이 프로그램이 바로 잘라요. 옆을 더 그려 넣어야 되면 AI가 같은 장면을 그 크기에 맞춰 다시 그려요. 비슷하게 나오지만 세세한 부분까지 똑같진 않아요.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/showcase/ego-gemini.jpg" width="100%" alt="에고 라이트로 제미나이"><br><b>로그인해 둔 사이트로</b><br><sub>에고 라이트(제가 로그인해 두고 쓰는 브라우저)에서 제미나이 앱으로 그려서 받아 와요. 한 장에 31초에서 34초 걸렸어요. 로그인이 안 돼 있으면 거기서 멈추고, 여러분들이 직접 로그인하실 수 있게 그 화면을 띄워 드려요. 비밀번호를 대신 치는 일은 절대 없어요.</sub></td>
-<td width="50%" valign="top"><img src="docs/showcase/writer.jpg" width="100%" alt="AI 글쓰기 직원이랑"><br><b>AI 글쓰기 직원이랑 같이</b> · <a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a><br><sub>AI 글쓰기 직원이 제 영상으로 쓴 글에서 그림이 비어 있는 칸이랑 <code>[image: gen ...]</code> 표시를 찾아서 그려 넣어요. 제 영상 장면은 그대로 두고요. 그다음에 글쓰기 직원 미리보기(build)를 다시 만들면 그림까지 같이 들어가요.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/ego-gemini.jpg" width="100%" alt="에고 라이트로 제미나이"><br><b>로그인해 둔 사이트로</b><br><sub>에고 라이트(제가 로그인해 두고 쓰는 브라우저)에서 제미나이 앱으로 그려서 받아 와요. 한 장에 31초에서 34초 걸렸어요. 로그인이 풀려 있으면 거기서 멈추고 로그인 화면을 띄워요. 로그인은 직접 해 주세요. 비밀번호는 절대 대신 안 쳐요.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/writer.jpg" width="100%" alt="AI 글쓰기 직원이랑"><br><b>AI 글쓰기 직원이랑 같이</b> · <a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a><br><sub>AI 글쓰기 직원이 제 영상으로 쓴 글에서 그림이 비어 있는 칸이랑 <code>[image: gen ...]</code> 표시를 찾아서 그려 넣어요. 제 영상 장면은 그대로 두고요. 그다음에 AI 글쓰기 직원 미리보기(build)를 다시 만들면 그림까지 같이 들어가요.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/showcase/studio.jpg" width="100%" alt="AI Image Studio"><br><b>내 컴퓨터에 이미지 서비스</b><br><sub><code>serve</code> 한 줄이면 웹페이지가 하나 떠요. 글을 쓰거나 사진을 올리면 스타일 입힌 그림이 나와요. 한글로 써도 돼요. 기본은 내 컴퓨터에서만 열려요.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/studio.jpg" width="100%" alt="AI Image Studio"><br><b>내 컴퓨터에 이미지 서비스</b><br><sub><code>serve</code> 를 돌리고 브라우저에서 <code>http://127.0.0.1:8787</code> 을 열면 이미지 서비스 페이지가 나와요. 글을 쓰거나 사진을 올리면 스타일 입힌 그림이 나와요. 한글로 써도 돼요. 기본은 내 컴퓨터에서만 열려요.</sub></td>
 <td width="50%" valign="top"><img src="docs/showcase/sdxl-test.jpg" width="100%" alt="SDXL 워크플로우 테스트"><br><b>당신의 컴퓨터는?</b><br><sub>점검 명령(<code>doctor</code>)이 내 컴퓨터 칩, 메모리, 저장 공간을 보고 맞는 모델 3개를 골라 줘요. AI 모델이 모여 있는 허깅페이스에서 지금 많이 받는 모델도 라이선스랑 같이 보여 주고요. 모델마다 ComfyUI 작업 순서(워크플로)를 만들어서 검사하고 한 장 그려 봐요. 이 그림은 SDXL 모델로 그려 본 테스트예요.</sub></td>
 </tr>
 </table>
 
 ## 실제로 걸린 시간
 
-제 맥 스튜디오(Apple M5 Max, 메모리 64GB, ComfyUI 0.46)에서 잰 거예요.
+제 맥(Apple M5 Max, 메모리 64GB, ComfyUI 0.46)에서 잰 거예요. 같은 칩 맥 두 대에서 쟀어요.
 
 | 무엇을 | 모델 | 시간 |
 |---|---|---|
 | 1024x1024 한 장 | FLUX.2 [klein] 4B, 4스텝 | 4.0초 (처음 한 번은 모델 올리느라 19.8초) |
 | 플랫폼 크기 한 장(약 100만 화소) | FLUX.2 [klein] 4B | 4.5초에서 6초 |
-| 참고 그림 보면서 한 장(캐릭터, 시리즈 맞추기) | FLUX.2 [klein] 4B | 약 16초 |
+| 참고 그림 보면서 한 장(캐릭터, 시리즈 맞추기) | FLUX.2 [klein] 4B | 16초에서 24초 |
 | 1024x1024 한 장 | SDXL base 1.0, 25스텝 | 13.7초 (처음 17.8초) |
 | 제미나이 앱 한 장 | 에고 라이트로 | 31.0초, 33.8초 (두 번 쟀어요) |
 
@@ -75,17 +75,17 @@ npx github:wonseokjung/connect-ai-image install-skill
 
 유료 이미지 API는 꺼져 있어요. 켜는 옵션도 없어요.
 
-## 이건 절대 안 그려요
+## 그리기 전에 막는 것
 
 - 실제 사람, 닮은 사람. 사람은 만든 캐릭터만 그려요.
 - 가짜 화면 캡처, 가짜 후기, 지어낸 숫자
 - 내가 직접 적지 않은 글자. 그림 안 글자는 `--text`로 내가 넣은 문구만 들어가요. 유튜브 썸네일은 글자 없는 배경만 그려요.
 
-이런 건 그리기 전에 먼저 막아요. 다 그린 뒤에도 크기가 맞는지, 텅 빈 그림이나 까만 그림, 깨진 파일, 거의 똑같은 그림이 없는지 한 번 더 확인해요.
+문장에 이런 게 보이면 그리기 전에 먼저 막아요. 다 그린 뒤에는 크기가 맞는지, 텅 빈 그림이나 까만 그림, 깨진 파일, 거의 똑같은 그림이 없는지 한 번 더 봐요. 그래도 올리기 전에 얼굴, 글자, 숫자는 한 번 직접 봐 주세요.
 
 ## 결과는 어디에 있나요
 
-`out/날짜_이름/` 폴더에 플랫폼마다 폴더가 생기고, `contact_sheet.jpg`(한눈에 보는 시트), `report.md`(엔진, 모델, 시간, 라이선스), `handoff/images.json`(다른 직원한테 넘기는 파일)이 같이 나와요. 이 파일을 AI 글쓰기 직원이랑 AI 마케터 직원이 이어받거든요. 올리는 건 여러분들이 시트를 보신 다음에 하시면 돼요. 이 직원이 알아서 올리는 일은 없어요.
+`out/날짜_이름/` 폴더에 플랫폼마다 폴더가 생기고, `contact_sheet.jpg`(한눈에 보는 시트), `report.md`(엔진, 모델, 시간, 라이선스), `handoff/images.json`(다른 직원한테 넘기는 파일)이 같이 나와요. 이 파일을 AI 글쓰기 직원이랑 AI 마케터 직원이 이어받거든요. 저는 `contact_sheet.jpg` 로 먼저 쭉 훑어보고, 마음에 드는 것만 골라서 직접 올려요. 이 직원이 알아서 올리는 일은 없어요.
 
 모델 없이 먼저 구경해 보고 싶으시면 `npx github:wonseokjung/connect-ai-image demo`를 돌려 보세요. 데모에서는 AI 모델이 안 돌아요. 제가 미리 그려 둔 예시 그림을 보여 드리는 거고, 그림마다 어떤 모델이 어느 컴퓨터에서 몇 초 걸렸는지 다 적혀 있어요.
 
@@ -105,7 +105,7 @@ AI 직원을 하나씩 오픈소스로 만들고 있어요. 필요한 직원부�
 <tr><td width="34%" valign="top"><b>AI 마케팅팀</b><br><a href="https://github.com/wonseokjung/connect-ai-marketer"><code>connect-ai-marketer</code></a></td><td valign="top">내 브라우저에서 24시간 댓글, 리스닝, 업로드를 맡아요.</td></tr>
 <tr><td width="34%" valign="top"><b>AI 글쓰기 직원</b><br><a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a></td><td valign="top">영상 하나 주면 플랫폼마다 내 말투로 글을 쓰고 사진까지 같이 만들어 줘요.</td></tr>
 <tr><td width="34%" valign="top"><b>AI XR 직원</b><br><a href="https://github.com/wonseokjung/connect-ai-xr"><code>connect-ai-xr</code></a></td><td valign="top">한 문장 주면 메타 퀘스트에서 열리는 XR 앱을 만들어 줘요. 컴퓨터랑 폰에서도 열려요.</td></tr>
-<tr><td width="34%" valign="top"><b>AI 총무·세무 직원</b><br><a href="https://github.com/wonseokjung/connect-ai-accountant"><code>connect-ai-accountant</code></a></td><td valign="top">영수증, 홈택스, 카드, 통장 넣으면 월 비용표랑 세무사님께 드릴 폴더가 나와요.</td></tr>
+<tr><td width="34%" valign="top"><b>AI 세무회계 직원</b><br><a href="https://github.com/wonseokjung/connect-ai-accountant"><code>connect-ai-accountant</code></a></td><td valign="top">영수증, 홈택스, 카드, 통장 넣으면 월 비용표랑 세무사님께 드릴 폴더가 나와요.</td></tr>
 <tr><td width="34%" valign="top"><b>AI 개발 직원</b><br><a href="https://github.com/wonseokjung/connect-ai-developer"><code>connect-ai-developer</code></a></td><td valign="top">한 문장 주면 가입, DB, 테스트 결제까지 붙은 서비스를 만들어요. 올리고 배포하는 건 여러분들이 좋다고 할 때만요.</td></tr>
 <tr><td width="34%" valign="top"><b>AI 이미지 직원</b> · <b>지금 보는 직원</b><br><a href="https://github.com/wonseokjung/connect-ai-image"><code>connect-ai-image</code></a></td><td valign="top">한 문장 주면 플랫폼마다 크기 맞춘 그림을 내 컴퓨터에서 무료로 그려 줘요.</td></tr>
 </table>
@@ -115,7 +115,7 @@ AI 직원을 하나씩 오픈소스로 만들고 있어요. 필요한 직원부�
 
 명령이랑 옵션은 [docs/guide.ko.md](docs/guide.ko.md)에 다 정리해 뒀어요.
 
-라이선스는 MIT + Commons Clause예요. 코드는 다 공개돼 있는데, 판매는 안 되는 라이선스거든요. 내 사업, 내 채널에 마음껏 쓰고 고치고 나눠도 돼요. 이걸로 그린 그림도 여러분들 거예요. 다만 그림을 판매하실 때는 그린 모델의 라이선스도 봐 주세요. FLUX.2 [klein] 4B는 Apache-2.0이고, SDXL은 OpenRAIL++(쓰면 안 되는 용도가 적혀 있어요), 사이트로 그린 건 그 사이트 약관을 따라요. `report.md`에 그림마다 적혀 있어요. 안 되는 건 딱 하나예요. 이 도구 자체를 돈 받고 팔거나, 가치의 전부나 대부분이 이 도구에서 나오는 유료 서비스나 강의를 만들어서 파는 거요. 자세한 건 LICENSE를, 같이 쓰는 프로그램이랑 모델은 [NOTICE.md](NOTICE.md)를 보세요.
+라이선스는 MIT + Commons Clause예요. 코드는 다 공개돼 있는데, 판매는 안 되는 라이선스거든요. 내 사업, 내 채널에 마음껏 쓰고 고치고 나눠도 돼요. 그린 그림을 쓰거나 판매하실 때는 그 그림을 그린 모델 라이선스를 꼭 봐 주세요. FLUX.2 [klein] 4B는 Apache-2.0이고, SDXL은 OpenRAIL++(쓰면 안 되는 용도가 적혀 있어요), 사이트로 그린 건 그 사이트 약관을 따라요. `report.md`에 그림마다 적혀 있어요. 안 되는 건 딱 하나예요. 이 도구 자체를 돈 받고 팔거나, 가치의 전부나 대부분이 이 도구에서 나오는 유료 서비스나 강의를 만들어서 파는 거요. 자세한 건 LICENSE를, 같이 쓰는 프로그램이랑 모델은 [NOTICE.md](NOTICE.md)를 보세요.
 
 이런 도구를 내 AI 에이전트로 직접 만드는 법은 [비주얼 바이브코딩](https://www.aicitybuilders.com/vibecoding)에서 알려 드려요.
 

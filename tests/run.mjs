@@ -156,6 +156,32 @@ await t('service: health answers, a real-person prompt is refused before any dra
   } finally { server.close(); }
 });
 
+await t('workflow JSON opens in ComfyUI with readable node names', () => {
+  const fam = {id: 'flux2', label: WF.FAMILIES.flux2.label, files: {unet: 'flux-2-klein-4b.safetensors', clip: 'qwen_3_4b.safetensors', vae: 'flux2-vae.safetensors'}, settings: {steps: 4, cfg: 1}};
+  const g = WF.build(fam, {prompt: 'a cup', w: 1024, h: 1024, seed: 1});
+  assert.match(g.unet._meta.title, /Model · FLUX\.2 \[klein\]/);
+  assert.match(g.pos._meta.title, /Your sentence/);
+  assert.ok(Object.values(g).every((n) => n._meta?.title?.startsWith('connect-ai-image · ')));
+});
+
+await t('contact sheet: a block wider than the sheet wraps at full height; restyle shows your picture first', async () => {
+  const {contactSheet} = await import('../lib/sheet.mjs');
+  const dir = path.join(tmp, 'sheet'); fs.mkdirSync(path.join(dir, '_work'), {recursive: true});
+  const L = {title: 'wrap test', drawings: {}, outputs: {}};
+  const sizes = [[966, 644], [1080, 1350], [1600, 900], [1200, 627], [1080, 1080], [1080, 1920], [1280, 720], [1080, 1920], [1080, 1350]];
+  for (const [i, [w, h]] of sizes.entries()) {
+    const f = `p${i}.jpg`;
+    await sharp({create: {width: w, height: h, channels: 3, background: {r: 40 + i * 20, g: 90, b: 120}}}).jpeg().toFile(path.join(dir, f));
+    L.outputs[`a::${i}`] = {job: 'a', drawing: 'a__d', file: f, label: `size ${i}`, w, h, status: 'ok'};
+  }
+  L.drawings['a__d'] = {job: 'a', kind: 'restyle', engine: 'comfy', seconds: 3, refs: ['before_me.jpg']};
+  await sharp({create: {width: 600, height: 600, channels: 3, background: {r: 200, g: 180, b: 150}}}).jpeg().toFile(path.join(dir, '_work', 'before_me.jpg'));
+  const out = await contactSheet(dir, L);
+  const m = await sharp(out).metadata();
+  assert.ok(m.width <= 2400, `sheet ${m.width} wide`);
+  assert.ok(m.height > 900, 'nine sizes wrap onto more than one line');
+});
+
 fs.rmSync(tmp, {recursive: true, force: true});
 console.log(`\n  ${n - bad} of ${n} passed\n`);
 process.exit(bad ? 1 : 0);

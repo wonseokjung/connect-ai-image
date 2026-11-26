@@ -27,18 +27,18 @@ You need [Node.js](https://nodejs.org) 20.9 or newer and a coding agent. To draw
 
 ## Skills
 
-Everything below ran for real on my Mac Studio. Under each picture: its size, which engine made it, and how many seconds it took.
+Everything below ran for real on my two Macs (Apple M5 Max, 64 GB). Under each picture: its size, which engine made it, and how many seconds it took.
 
 <table>
 <tr>
-<td colspan="2" valign="top"><img src="docs/showcase/all-sizes.jpg" width="100%" alt="One sentence, every size"><br><b>One sentence, every size</b><br><sub>"A desk lamp lighting a notebook and a laptop." Nine sizes from that one sentence. One new drawing per shape, shared by the sizes with the same shape, so nothing is a cropped leftover.</sub></td>
+<td colspan="2" valign="top"><img src="docs/showcase/all-sizes.jpg" width="100%" alt="One sentence, every size"><br><b>One sentence, every size</b><br><sub>"A desk lamp lighting a notebook and a laptop." Nine sizes from that one sentence. One new drawing per shape, shared by the sizes with the same shape; fitting each exact size only trims the edges.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="docs/showcase/series.jpg" width="100%" alt="Brand series"><br><b>Brand series</b><br><sub>Five pictures, Monday to Friday, from one style sheet. Light and colours hold together as one set. The cafe is made up (Gold Hour Coffee).</sub></td>
-<td width="50%" valign="top"><img src="docs/showcase/character.jpg" width="100%" alt="Character sheet"><br><b>Character sheet</b><br><sub>A made-up person: the sheet first, then every scene drawn from that sheet. Face, hair and apron stay the same. Never a real person.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/character.jpg" width="100%" alt="Character sheet"><br><b>Character sheet</b><br><sub>A made-up person: the sheet first, then every scene drawn from that sheet. Face, hair and apron stay close from scene to scene (each scene is redrawn, so small details shift). Never a real person.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/showcase/restyle.jpg" width="100%" alt="Restyle"><br><b>Restyle</b><br><sub>Same layout, another look. This one is paper-cut.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/restyle.jpg" width="100%" alt="Restyle"><br><b>Restyle</b><br><sub>Redrawn from your picture in another look; the layout stays close. This one is paper-cut.</sub></td>
 <td width="50%" valign="top"><img src="docs/showcase/extend.jpg" width="100%" alt="Other sizes"><br><b>Other sizes</b><br><sub>A plain resize is a crop done by code (no AI). When the sides need more picture, the AI draws the same scene again in the new shape. Close, not pixel-exact.</sub></td>
 </tr>
 <tr>
@@ -46,20 +46,20 @@ Everything below ran for real on my Mac Studio. Under each picture: its size, wh
 <td width="50%" valign="top"><img src="docs/showcase/writer.jpg" width="100%" alt="With the AI Writing Employee"><br><b>With the AI Writing Employee</b> · <a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a><br><sub>It reads a writer post, finds the parts with no picture and the <code>[image: gen ...]</code> lines, draws them and writes them back. My video frames stay. Run the writer's build and they are in the preview.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/showcase/studio.jpg" width="100%" alt="AI Image Studio"><br><b>An image service on your computer</b><br><sub>One line, <code>serve</code>, and a page opens. Type a prompt (Korean works too) or upload a picture, get it back in your style. Only on your computer unless you say otherwise.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/studio.jpg" width="100%" alt="AI Image Studio"><br><b>An image service on your computer</b><br><sub>Run <code>serve</code> and open <code>http://127.0.0.1:8787</code> in your browser. Type a prompt (Korean works too) or upload a picture, get it back in your style. Only on your computer unless you say otherwise.</sub></td>
 <td width="50%" valign="top"><img src="docs/showcase/sdxl-test.jpg" width="100%" alt="SDXL workflow test"><br><b>"What is my computer?"</b><br><sub><code>doctor</code> reads your chip, memory and disk and picks three models that fit, plus a live Hugging Face list with licences. It builds the ComfyUI workflow for each model, checks it, and draws one test. This one is SDXL.</sub></td>
 </tr>
 </table>
 
 ## Measured times
 
-On my Mac Studio (Apple M5 Max, 64 GB memory, ComfyUI 0.46).
+On my Macs (Apple M5 Max, 64 GB memory, ComfyUI 0.46), two machines with the same chip.
 
 | What | Model | Time |
 |---|---|---|
 | one 1024x1024 picture | FLUX.2 [klein] 4B, 4 steps | 4.0 s (19.8 s the first time, while the model loads) |
 | one platform-size picture (about 1 MP) | FLUX.2 [klein] 4B | 4.5 to 6 s |
-| one picture from a reference (character, anchored series) | FLUX.2 [klein] 4B | about 16 s |
+| one picture from a reference (character, anchored series) | FLUX.2 [klein] 4B | 16 to 24 s |
 | one 1024x1024 picture | SDXL base 1.0, 25 steps | 13.7 s (17.8 s first) |
 | one picture in the Gemini app | through Ego Lite | 31.0 s, 33.8 s (two runs) |
 
@@ -75,13 +75,13 @@ Measure your own with `npx connect-ai-image doctor --bench`.
 
 Paid image APIs are off, and there is no switch to turn them on.
 
-## Never drawn
+## Stopped before drawing
 
 - A real person or a look-alike. People are made-up characters only.
 - Fake screenshots, fake reviews, made-up numbers.
 - Words you did not write. Text inside a picture only comes from your own `--text`. YouTube thumbnails are a base with no text.
 
-The guard stops these before anything is drawn. After drawing, every picture is checked again: size, empty, black, broken, near-duplicates.
+The guard stops prompts that ask for these before anything is drawn. After drawing, every picture is checked again: size, empty, black, broken, near-duplicates. Still look at faces, words and numbers yourself before you post.
 
 ## Where the results are
 
@@ -105,7 +105,7 @@ I'm building AI employees one by one, in the open. Grab the one you need first.
 <tr><td width="34%" valign="top"><b>AI Marketing Team</b><br><a href="https://github.com/wonseokjung/connect-ai-marketer"><code>connect-ai-marketer</code></a></td><td valign="top">Replies, social listening and uploads, 24/7 in your own browser.</td></tr>
 <tr><td width="34%" valign="top"><b>AI Writer</b><br><a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a></td><td valign="top">Give it one video, and it writes a post for every platform in your voice, with pictures.</td></tr>
 <tr><td width="34%" valign="top"><b>AI XR Developer</b><br><a href="https://github.com/wonseokjung/connect-ai-xr"><code>connect-ai-xr</code></a></td><td valign="top">Give it one sentence, and it makes an XR app that opens on Meta Quest, and on any computer or phone.</td></tr>
-<tr><td width="34%" valign="top"><b>AI Admin + Bookkeeping</b><br><a href="https://github.com/wonseokjung/connect-ai-accountant"><code>connect-ai-accountant</code></a></td><td valign="top">Receipts, 홈택스, card and bank in. A monthly sheet and a package for your tax accountant out.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Tax and Accounting Employee</b><br><a href="https://github.com/wonseokjung/connect-ai-accountant"><code>connect-ai-accountant</code></a></td><td valign="top">Receipts, 홈택스, card and bank in. A monthly sheet and a package for your tax accountant out.</td></tr>
 <tr><td width="34%" valign="top"><b>AI Developer</b><br><a href="https://github.com/wonseokjung/connect-ai-developer"><code>connect-ai-developer</code></a></td><td valign="top">One sentence in, a service with sign-up, a database and test payments out. Push and deploy only when you say yes.</td></tr>
 <tr><td width="34%" valign="top"><b>AI Image Employee</b> · <b>this one</b><br><a href="https://github.com/wonseokjung/connect-ai-image"><code>connect-ai-image</code></a></td><td valign="top">One sentence in, a picture sized for every platform out, drawn free on your own computer.</td></tr>
 </table>

@@ -36,8 +36,8 @@
 | 명령 | 하는 일 |
 |---|---|
 | `writer <글쓰기 결과 폴더> [--sections]` | `image-plan.json` 을 만들어요. `[image: gen ...]` 줄마다, `--sections` 면 그림 없는 `##` 칸이나 `---` 칸마다 하나씩. 칸마다 `prompt` 를 써 주세요. |
-| `writer <글쓰기 결과 폴더> --draw [--style s]` | 글쓰기 직원 크기로 그려서 `source/files/` 에 넣고 `post.md` 에 `[image: file ...]` 줄을 넣어요(원래 글은 `post.before-image.md`). 그다음 글쓰기 직원 `build`. |
-| `hook --out {out} --w {w} --h {h}` | 글쓰기 직원 `imageHook.command` 용. 문장은 표준 입력으로 받고 PNG 하나를 내요. |
+| `writer <글쓰기 결과 폴더> --draw [--style s]` | AI 글쓰기 직원 크기로 그려서 `source/files/` 에 넣고 `post.md` 에 `[image: file ...]` 줄을 넣어요(원래 글은 `post.before-image.md`). 그다음 AI 글쓰기 직원 `build`. |
+| `hook --out {out} --w {w} --h {h}` | AI 글쓰기 직원 `imageHook.command` 용. 문장은 표준 입력으로 받고 PNG 하나를 내요. |
 | `handoff/images.json` | 결과 폴더마다 있어요. AI 글쓰기 직원이랑 AI 마케터 직원이 이어받아요. 그림마다 `ai_generated`, 엔진, 모델, 라이선스가 있고 `posted` 는 항상 false 예요. |
 
 ## 서비스

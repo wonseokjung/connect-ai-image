@@ -115,7 +115,7 @@ async function main() {
     log('');
     for (const [k, d] of Object.entries(r.ledger.drawings)) log(`  ${k.padEnd(36)} ${d.engine}${d.model ? ' · ' + d.model : ''}${d.seconds != null ? ` · ${d.seconds.toFixed(1)} s` : ''}${(d.findings || []).length ? dimmed('  ' + d.findings.map((f) => f.message).join('; ')) : ''}`);
     log('');
-    log(`  ${outs.length} file(s)  ${fails ? `${fails} failed a check` : gold('checks passed')}${looks ? dimmed(`, ${looks} to look at once`) : ''}${r.pending.length ? `, ${r.pending.length} waiting${r.pending[0].waiting === 'ego' ? ` on ${r.pending[0].site}` : ' for your agent'}` : ''}`);
+    log(`  ${outs.length} file(s)  ${!outs.length ? 'nothing drawn yet' : fails ? `${fails} failed a check` : gold('checks passed')}${looks ? dimmed(`, ${looks} to look at once`) : ''}${r.pending.length ? `, ${r.pending.length} waiting${r.pending[0].waiting === 'ego' ? ` on ${r.pending[0].site}` : ' for your agent'}` : ''}`);
     log(`  folder   ${show(r.outDir)}`);
     if (r.sheet) log(`  sheet    ${show(r.sheet)}`);
     log(`  report   ${show(r.report)}`);
@@ -194,12 +194,16 @@ async function main() {
       const target = pos[1] || '.';
       let files = [];
       if (fs.existsSync(target) && fs.statSync(target).isDirectory()) {
-        const walk = (d) => fs.readdirSync(d, {withFileTypes: true}).flatMap((e) => e.isDirectory() ? (['_agent', '_work', 'node_modules', 'handoff'].includes(e.name) ? [] : walk(path.join(d, e.name))) : /\.(png|jpe?g|webp)$/i.test(e.name) && e.name !== 'contact_sheet.jpg' ? [path.join(d, e.name)] : []);
+        const walk = (d) => fs.readdirSync(d, {withFileTypes: true}).flatMap((e) => e.isDirectory() ? (['_agent', '_work', 'node_modules', 'handoff', 'drawings', '_ego', '_image'].includes(e.name) ? [] : walk(path.join(d, e.name))) : /\.(png|jpe?g|webp)$/i.test(e.name) && e.name !== 'contact_sheet.jpg' ? [path.join(d, e.name)] : []);
         files = walk(target);
       } else files = pos.slice(1);
       if (!files.length) throw new Error('No pictures found.');
       const want = opt('for') ? pick(platforms, opt('for'))[0] : null;
-      const rows = await checkFiles(files, {want: want || ((f) => platforms[path.basename(path.dirname(f))] || null)});
+      // in a run folder, sizes cut from the same drawing are meant to look alike: do not call them near-duplicates
+      let groupOf = null;
+      const rj = fs.existsSync(target) && fs.statSync(target).isDirectory() && path.join(target, 'results.json');
+      if (rj && fs.existsSync(rj)) { try { const R = JSON.parse(fs.readFileSync(rj, 'utf8')); const m = new Map(Object.values(R.outputs || {}).map((o) => [path.resolve(target, o.file), o.drawing])); groupOf = (f) => m.get(path.resolve(f)); } catch {} }
+      const rows = await checkFiles(files, {want: want || ((f) => platforms[path.basename(path.dirname(f))] || null), groupOf});
       let bad = 0;
       for (const r of rows) {
         const fail = r.findings.some((f) => f.level === 'fail');
@@ -256,7 +260,7 @@ async function main() {
       const r = await W.draw(path.resolve(run), {style: loadStyle(opt('style')), ...common()});
       finish(r);
       for (const p of r.placed) log(`  ${p.platform.padEnd(10)} ${p.marker}`);
-      log(dimmed(`  post.md 에 그림 줄을 넣었어요(원본은 post.before-image.md). 이제 글쓰기 직원으로 build 를 돌리면 미리보기에 들어가요.`));
+      log(dimmed(`  post.md 에 그림 줄을 넣었어요(원본은 post.before-image.md). 이제 AI 글쓰기 직원으로 build 를 돌리면 미리보기에 들어가요.`));
       return;
     }
     case 'models': {
@@ -297,7 +301,7 @@ async function main() {
       log(`  ${fam.label}: ${Object.values(fam.files).join(' + ')}  ·  ${Object.keys(g).length} nodes  ·  ${v.ok ? gold('valid on this ComfyUI') : 'NOT valid: ' + v.errors.join('; ')}`);
       const out = path.resolve(opt('out') || path.join('out', 'workflows', `${fam.id}.json`));
       WF.save(g, out);
-      log(`  saved    ${show(out)}   (open it in ComfyUI: Workflow > Open, API format)`);
+      log(`  saved    ${show(out)}   (drag this file onto the ComfyUI page to see it as a graph)`);
       if (flag('test') && v.ok) {
         const r = await comfy.generate({prompt: g.pos.inputs.text, w: 1024, h: 1024, seed: 7, url: opt('comfy-url'), tag: `workflow_${fam.id}`, model: fam.id});
         const img = out.replace(/\.json$/, '.png');

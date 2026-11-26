@@ -1,10 +1,15 @@
 {
   "name": "paper-cut",
   "about": "Layered paper-cut illustration for explainers and blog headers.",
-  "look": "layered paper-cut illustration, clean shapes, gentle depth between paper layers, simple and readable",
+  "look": "handmade layered paper-cut craft illustration made of cut card stock, every object built from flat paper pieces with visible cut edges, gentle depth between paper layers, simple and readable",
   "light": "soft top light with small shadows under each paper layer",
-  "palette": ["#14213D", "#D6892A", "#F4EBDD", "#3FB7A6"],
+  "palette": [
+    "#14213D",
+    "#D6892A",
+    "#F4EBDD",
+    "#3FB7A6"
+  ],
   "colors": "deep navy, warm gold, paper cream, teal",
-  "texture": "visible paper fibre",
+  "texture": "visible cut-paper edges, layered card stock, matte paper fibres, no glossy 3D surfaces",
   "camera": "straight on, flat front view"
 }
