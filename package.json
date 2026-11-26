@@ -1,0 +1,61 @@
+{
+  "name": "connect-ai-image",
+  "version": "0.1.0",
+  "description": "Your AI image employee, free first. One sentence in, pictures for every platform out (Naver blog, Threads, X, LinkedIn, Instagram feed and story, YouTube thumbnail base, Shorts), drawn on your own computer with ComfyUI + FLUX.2 [klein] 4B (0 won, offline) or by the image tool inside the coding agent you already pay for. Brand series from one style sheet, a made-up character kept the same across scenes, restyle, extend to another shape, checks (size, empty or black, near-duplicates), a guard (no real people, no fake screenshots or numbers, only your own words in a picture), a contact sheet and a report. Never posts by itself.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "CONNECT AI LAB",
+  "bin": {
+    "connect-ai-image": "bin/cli.mjs"
+  },
+  "scripts": {
+    "demo": "node bin/cli.mjs demo",
+    "test": "node tests/run.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "sharp": "0.35.5"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skill/",
+    "styles/",
+    "examples/",
+    "tests/",
+    "platforms.json",
+    "models.json",
+    "guard.json",
+    "scripts/",
+    "sites.json",
+    "catalog.json",
+    "docs/guide.md",
+    "docs/guide.ko.md",
+    "NOTICE.md",
+    "runtime-lock.json",
+    "README.md",
+    "README.ko.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "image-generation",
+    "comfyui",
+    "flux",
+    "flux-2-klein",
+    "free",
+    "local",
+    "social-media",
+    "thumbnail",
+    "blog",
+    "threads",
+    "instagram",
+    "character-sheet",
+    "brand",
+    "agent-skill",
+    "claude-code",
+    "codex",
+    "antigravity"
+  ]
+}

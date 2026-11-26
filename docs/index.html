@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Image Employee</title>
+<meta name="description" content="connect-ai-image: the AI Image Employee by CONNECT AI LAB. One sentence in, a picture sized for every platform out, drawn free on your own computer.">
+<meta property="og:image" content="social-preview.jpg">
+<style>:root{--bg:#0B0A09;--bg2:#14110E;--ink:#EBE2D2;--dim:rgba(235,226,210,.62);--faint:rgba(235,226,210,.14);--gold:#D6892A;--goldhi:#F2B45A;--teal:#3FB7A6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:300;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.5;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:var(--goldhi);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+header{padding:30px 0 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:400}.brand b{color:var(--goldhi);font-weight:400}
+nav{display:flex;gap:20px;font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:48px;align-items:center;padding:60px 0 40px}
+@media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.wrap{padding:0 16px}.kicker{letter-spacing:.16em;font-size:11px}.kicker:before{width:20px}nav{gap:14px}}
+.hero>div{min-width:0}
+.kicker{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--goldhi);font-weight:400;display:flex;align-items:center;gap:14px}
+.kicker:before{content:"";width:40px;height:1.5px;background:var(--gold)}
+h1{font-family:"Cormorant Garamond","Noto Serif KR",Georgia,"Times New Roman",serif;font-size:clamp(44px,6vw,84px);font-weight:400;letter-spacing:-.015em;line-height:1.02;margin:18px 0 14px}
+h1 em{font-style:italic;color:var(--goldhi)}
+.ko{font-size:clamp(16px,1.5vw,19px);margin:0 0 10px;font-weight:400}
+.lead{font-size:clamp(15px,1.3vw,18px);color:var(--dim);max-width:32em;margin:0 0 26px}
+.cmd{display:flex;align-items:center;gap:10px;background:var(--bg2);border:1px solid var(--faint);border-radius:12px;padding:12px 12px 12px 18px;font-family:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;font-size:clamp(13px,1.2vw,16px);max-width:560px;margin-bottom:10px}
+.cmd span{flex:1;min-width:0;overflow-x:auto;white-space:nowrap}.cmd i{color:var(--gold);font-style:normal}
+button[data-copy]{background:rgba(214,137,42,.14);border:1px solid rgba(214,137,42,.5);color:var(--goldhi);border-radius:8px;padding:7px 14px;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}
+button[data-copy].done{border-color:var(--teal);color:var(--teal)}
+.film{border-radius:16px;overflow:hidden;border:1px solid var(--faint);box-shadow:0 40px 120px rgba(0,0,0,.6)}.film img{width:100%;display:block}
+h2{font-family:"Cormorant Garamond","Noto Serif KR",Georgia,serif;font-weight:400;font-size:clamp(30px,3.6vw,48px);margin:0 0 6px}
+h2 em{font-style:italic;color:var(--goldhi)}
+.sub{color:var(--dim);margin:0 0 28px;font-size:15px}
+section{padding:56px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:620px){.grid{grid-template-columns:1fr}}
+.grid div{border:1px solid var(--faint);border-radius:14px;padding:22px;background:var(--bg2)}
+.grid b{font-family:Georgia,serif;font-size:30px;font-weight:400;color:var(--gold);display:block;line-height:1}.grid h4{margin:12px 0 6px;font-size:17px;font-weight:400}.grid p{margin:0;color:var(--dim);font-size:14px}
+.never{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media (max-width:720px){.never{grid-template-columns:1fr}}
+.never li{border-left:2px solid var(--gold);padding:8px 16px;color:var(--dim)}.never li b{color:var(--ink);font-weight:400}
+footer{padding:70px 0 50px;color:var(--dim);font-size:14px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+footer img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid var(--faint)}.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}@media (max-width:760px){.shots{grid-template-columns:1fr}}.shots figure{margin:0;border:1px solid var(--faint);border-radius:14px;overflow:hidden;background:var(--bg2)}.shots img{width:100%;display:block}.shots figcaption{padding:12px 16px;font-size:15px}.shots .wide{grid-column:1/-1}.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:10px}.steps li{counter-increment:s;border:1px solid var(--faint);border-radius:12px;padding:16px 20px;background:var(--bg2);font-size:17px;display:flex;gap:18px;align-items:baseline}.steps li:before{content:counter(s,decimal-leading-zero);font-family:Georgia,serif;color:var(--gold);font-size:22px}.steps code{font-family:"SF Mono",Menlo,monospace;font-size:14px;color:var(--goldhi)}.mascot{display:flex;gap:10px;margin-top:18px}.mascot img{width:56px;height:56px;image-rendering:pixelated;border-radius:12px}</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand"><b>CONNECT</b> AI LAB</div><nav><a href="https://github.com/wonseokjung/connect-ai-image">GitHub</a><a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube</a><a href="https://www.aicitybuilders.com/vibecoding">Course</a></nav></header>
+<div class="hero"><div>
+<div class="kicker">AI employee · image</div>
+<h1>One sentence in. <em>Every size</em> out.</h1>
+<p class="ko">AI 이미지 직원. 내 컴퓨터에서, 무료로.</p>
+<div class="cmd"><span><i>$</i> npx github:wonseokjung/connect-ai-image install-skill</span><button data-copy="npx github:wonseokjung/connect-ai-image install-skill">Copy</button></div>
+<div class="cmd"><span><i>$</i> npx github:wonseokjung/connect-ai-image demo</span><button data-copy="npx github:wonseokjung/connect-ai-image demo">Copy</button></div>
+<div class="mascot"><img src="painter/greet.gif" alt="도화서 화원"><img src="painter/draw.gif" alt="그리는 중"><img src="painter/check.gif" alt="검수"><img src="painter/done.gif" alt="완성"></div>
+</div><div class="film"><img src="showcase/all-sizes.jpg" alt="One sentence, every platform size"></div></div>
+<section><h2>교재 <em>순서</em></h2><ol class="steps"><li><span>설치 <code>npx github:wonseokjung/connect-ai-image install-skill</code></span></li><li><span>당신의 컴퓨터는? <code>doctor</code></span></li><li><span>모델 고르기 <code>models</code></span></li><li><span>워크플로우 만들기 <code>workflow --test</code></span></li><li><span>한 문장으로 모든 크기 뽑기 <code>draw</code></span></li><li><span>브랜드 시리즈 <code>series</code></span></li><li><span>캐릭터 시트 <code>character</code></span></li><li><span>스타일 바꾸기, 크기 바꾸기 <code>restyle · resize</code></span></li><li><span>로그인해 둔 사이트에서 바로 쓰기 <code>--engine ego</code></span></li><li><span>AI 글쓰기 직원이랑 같이 쓰기 <code>writer</code></span></li><li><span>내 컴퓨터에 이미지 서비스 열기 <code>serve</code></span></li><li><span>시트 보고 올리기 <code>contact_sheet.jpg</code></span></li></ol></section>
+<section><h2>실제로 <em>돌린 결과</em></h2><div class="shots"><figure class="wide"><img src="showcase/all-sizes.jpg" alt="한 문장, 모든 크기 · One sentence, every size" loading="lazy"><figcaption>한 문장, 모든 크기 · One sentence, every size</figcaption></figure><figure class=""><img src="showcase/series.jpg" alt="브랜드 시리즈 · Brand series" loading="lazy"><figcaption>브랜드 시리즈 · Brand series</figcaption></figure><figure class=""><img src="showcase/character.jpg" alt="캐릭터 시트 · Character sheet" loading="lazy"><figcaption>캐릭터 시트 · Character sheet</figcaption></figure><figure class=""><img src="showcase/restyle.jpg" alt="스타일 바꾸기 · Restyle" loading="lazy"><figcaption>스타일 바꾸기 · Restyle</figcaption></figure><figure class=""><img src="showcase/extend.jpg" alt="다른 크기로 · Other sizes" loading="lazy"><figcaption>다른 크기로 · Other sizes</figcaption></figure><figure class=""><img src="showcase/ego-gemini.jpg" alt="에고 라이트 + 제미나이 · Gemini in Ego Lite" loading="lazy"><figcaption>에고 라이트 + 제미나이 · Gemini in Ego Lite</figcaption></figure><figure class=""><img src="showcase/writer.jpg" alt="AI 글쓰기 직원이랑 · With the AI Writer" loading="lazy"><figcaption>AI 글쓰기 직원이랑 · With the AI Writer</figcaption></figure><figure class=""><img src="showcase/studio.jpg" alt="AI Image Studio" loading="lazy"><figcaption>AI Image Studio</figcaption></figure><figure class=""><img src="showcase/sdxl-test.jpg" alt="SDXL 워크플로우 테스트 · SDXL workflow test" loading="lazy"><figcaption>SDXL 워크플로우 테스트 · SDXL workflow test</figcaption></figure></div></section>
+<footer><img src="brand/jay.jpg" alt="AI Mentor Jay"><div><b style="color:var(--ink);font-weight:400">Made by AI Mentor Jay</b> · CONNECT AI LAB · AI education for everyone<br>Source available under MIT with the Commons Clause. <a href="https://github.com/wonseokjung/connect-ai-image">Code, license and NOTICE on GitHub</a></div></footer>
+</div>
+<script>document.querySelectorAll('button[data-copy]').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.copy).then(()=>{b.textContent='Copied';b.classList.add('done');setTimeout(()=>{b.textContent='Copy';b.classList.remove('done')},1600)})})</script>
+</body>
+</html>

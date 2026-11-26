@@ -1,0 +1,86 @@
+{
+  "about": "Pictures drawn earlier with the comfy engine and replayed by npx connect-ai-image demo. No AI model runs in the demo. Each entry says what made it.",
+  "subject": "a glowing golden desk lamp lighting an open notebook and a laptop on a dark wooden desk at night, a quiet one-person studio",
+  "style": "connect-ai-lab",
+  "pictures": {
+    "3-2": {
+      "file": "3-2.jpg",
+      "shape": "3:2",
+      "w": 1248,
+      "h": 832,
+      "engine": "comfy",
+      "model": "flux-2-klein-4b.safetensors",
+      "steps": 4,
+      "seed": 1333019102,
+      "seconds": 12.632,
+      "machine": "Mac Studio, Apple M5 Max, 64 GB (ComfyUI 0.46.0, mps)",
+      "date": "2026-11-26"
+    },
+    "4-5": {
+      "file": "4-5.jpg",
+      "shape": "4:5",
+      "w": 912,
+      "h": 1136,
+      "engine": "comfy",
+      "model": "flux-2-klein-4b.safetensors",
+      "steps": 4,
+      "seed": 236554056,
+      "seconds": 5.948,
+      "machine": "Mac Studio, Apple M5 Max, 64 GB (ComfyUI 0.46.0, mps)",
+      "date": "2026-11-26"
+    },
+    "16-9": {
+      "file": "16-9.jpg",
+      "shape": "16:9",
+      "w": 1360,
+      "h": 768,
+      "engine": "comfy",
+      "model": "flux-2-klein-4b.safetensors",
+      "steps": 4,
+      "seed": 710536781,
+      "seconds": 5.595,
+      "machine": "Mac Studio, Apple M5 Max, 64 GB (ComfyUI 0.46.0, mps)",
+      "date": "2026-11-26"
+    },
+    "1-91-1": {
+      "file": "1-91-1.jpg",
+      "shape": "1.91:1",
+      "w": 1408,
+      "h": 736,
+      "engine": "comfy",
+      "model": "flux-2-klein-4b.safetensors",
+      "steps": 4,
+      "seed": 1501286129,
+      "seconds": 4.592,
+      "machine": "Mac Studio, Apple M5 Max, 64 GB (ComfyUI 0.46.0, mps)",
+      "date": "2026-11-26"
+    },
+    "1-1": {
+      "file": "1-1.jpg",
+      "shape": "1:1",
+      "w": 1024,
+      "h": 1024,
+      "engine": "comfy",
+      "model": "flux-2-klein-4b.safetensors",
+      "steps": 4,
+      "seed": 940557410,
+      "seconds": 4.513,
+      "machine": "Mac Studio, Apple M5 Max, 64 GB (ComfyUI 0.46.0, mps)",
+      "date": "2026-11-26"
+    },
+    "9-16": {
+      "file": "9-16.jpg",
+      "shape": "9:16",
+      "w": 768,
+      "h": 1360,
+      "engine": "comfy",
+      "model": "flux-2-klein-4b.safetensors",
+      "steps": 4,
+      "seed": 423329688,
+      "seconds": 4.479,
+      "machine": "Mac Studio, Apple M5 Max, 64 GB (ComfyUI 0.46.0, mps)",
+      "date": "2026-11-26"
+    }
+  },
+  "id": "a-glowing-golden-desk-lamp-light"
+}

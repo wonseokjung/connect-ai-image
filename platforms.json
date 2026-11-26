@@ -1,0 +1,12 @@
+{
+  "_about": "One entry = one size. w x h is the file you get. shape = the picture the engine draws (one drawing is shared by every size with the same shape, then cropped to fit). verified = we read the size on the platform's own help page. If it is false, the size is a common choice from guides: check the platform before you rely on it. Add your own: copy an entry and give it a new key.",
+  "naver_blog": {"label": "Naver blog", "w": 966, "h": 644, "shape": "3:2", "verified": false, "note": "966 px is the body width of the Naver SmartEditor in third-party guides. Any width up to that shows full width."},
+  "threads": {"label": "Threads", "w": 1080, "h": 1350, "shape": "4:5", "verified": false, "note": "4:5 shows tallest in the feed in third-party guides."},
+  "x": {"label": "X", "w": 1600, "h": 900, "shape": "16:9", "verified": false, "note": "16:9 is a common single-image size in guides."},
+  "linkedin": {"label": "LinkedIn", "w": 1200, "h": 627, "shape": "1.91:1", "verified": false, "note": "1200 x 627 is the shared-image size in third-party guides."},
+  "instagram_feed": {"label": "Instagram feed", "w": 1080, "h": 1350, "shape": "4:5", "verified": false, "note": "4:5 portrait, the tallest feed shape in guides."},
+  "instagram_square": {"label": "Instagram square", "w": 1080, "h": 1080, "shape": "1:1", "verified": false},
+  "instagram_story": {"label": "Instagram story", "w": 1080, "h": 1920, "shape": "9:16", "verified": false, "note": "Keep important things away from the top and bottom 250 px (profile and reply bar)."},
+  "youtube_thumb": {"label": "YouTube thumbnail (base, no text)", "w": 1280, "h": 720, "shape": "16:9", "verified": true, "source": "YouTube Help, Add video thumbnails: 1280 x 720, minimum width 640 px, 16:9", "noText": true, "note": "A base picture only. Put your own face and words on it yourself."},
+  "shorts": {"label": "YouTube Shorts (9:16)", "w": 1080, "h": 1920, "shape": "9:16", "verified": false, "note": "9:16 vertical."}
+}

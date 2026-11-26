@@ -1,0 +1,25 @@
+{
+  "_about": "Image sites the ego engine can use in Ego Lite, in YOUR account, signed in by you. We never type a password or a code. One new task space per run, closed at the end. Personal use only: follow each site's terms, no bulk runs (at most 'max' pictures per run), and nothing that gets around a site's limits. If a site changes its page, these selectors may need an update.",
+  "gemini": {
+    "label": "Gemini app",
+    "url": "https://gemini.google.com/app",
+    "editor": ".ql-editor[contenteditable=\"true\"]",
+    "signin": "^(sign in|로그인)$",
+    "ask": "Create one image (no text in it), aspect ratio {shape}: {prompt}",
+    "max": 6,
+    "terms": "https://policies.google.com/terms/generative-ai/use-policy",
+    "note": "Gemini images carry Google's SynthID watermark.",
+    "answer": "model-response"
+  },
+  "chatgpt": {
+    "label": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "editor": "#prompt-textarea, textarea[name=\"prompt-textarea\"], [contenteditable=\"true\"]#prompt-textarea",
+    "signin": "^(log in|로그인)$",
+    "ask": "Create one image (no text in it), aspect ratio {shape}: {prompt}",
+    "max": 6,
+    "terms": "https://openai.com/policies/usage-policies",
+    "note": "Images may carry C2PA metadata.",
+    "answer": "[data-message-author-role=\"assistant\"]"
+  }
+}

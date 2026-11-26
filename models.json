@@ -1,0 +1,66 @@
+{
+  "_about": "Licence notes per model file, matched by name (first match wins). This is a note, not legal advice: read the model card of the file you installed. commercial = what the licence says about selling the pictures.",
+  "models": [
+    {
+      "match": "flux-2-klein-4b|flux2-klein-4b|klein-4b|klein_4b",
+      "name": "FLUX.2 [klein] 4B",
+      "license": "Apache-2.0",
+      "commercial": "yes, Apache-2.0 for the model and its outputs",
+      "card": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+    },
+    {
+      "match": "klein-base-4b|klein_base_4b",
+      "name": "FLUX.2 [klein] base 4B",
+      "license": "Apache-2.0",
+      "commercial": "yes, Apache-2.0",
+      "card": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B"
+    },
+    {
+      "match": "klein-9b|klein_9b|klein-base-9b",
+      "name": "FLUX.2 [klein] 9B",
+      "license": "FLUX Non-Commercial License",
+      "commercial": "no, non-commercial",
+      "card": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B"
+    },
+    {
+      "match": "flux3|flux-3",
+      "name": "FLUX 3 family",
+      "license": "FLUX Kommunity License (check the file you got)",
+      "commercial": "outputs only for Qualifying Users under the licence; read it",
+      "card": "https://bfl.ai/licensing"
+    },
+    {
+      "match": "flux2-dev|flux-2-dev|flux1-dev|flux-1-dev|flux_dev|flux1-krea",
+      "name": "FLUX [dev]",
+      "license": "FLUX Non-Commercial License",
+      "commercial": "no for the model; read the licence for outputs",
+      "card": "https://bfl.ai/licensing"
+    },
+    {
+      "match": "schnell",
+      "name": "FLUX.1 [schnell]",
+      "license": "Apache-2.0",
+      "commercial": "yes, Apache-2.0",
+      "card": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
+    },
+    {
+      "match": "z_image|z-image",
+      "name": "Z-Image Turbo",
+      "license": "Apache-2.0",
+      "commercial": "yes, Apache-2.0",
+      "card": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+    },
+    {
+      "match": "sd_xl|sdxl",
+      "name": "Stable Diffusion XL",
+      "license": "CreativeML Open RAIL++-M",
+      "commercial": "yes, with the use restrictions in the licence",
+      "card": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+    }
+  ],
+  "agent": {
+    "name": "your agent's own image tool",
+    "license": "the terms of your agent's plan (Antigravity, Codex, ...)",
+    "commercial": "read your plan's terms"
+  }
+}

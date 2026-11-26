@@ -1,0 +1,10 @@
+{
+  "name": "connect-ai-lab",
+  "about": "CONNECT AI LAB house look: near-black, one warm gold light, quiet and premium.",
+  "look": "cinematic editorial photograph, quiet and premium, lots of dark negative space, one clear subject",
+  "light": "a single warm gold key light from the side, soft falloff into near-black",
+  "palette": ["#0B0A09", "#D6892A", "#EBE2D2"],
+  "colors": "near-black, warm gold, ivory",
+  "texture": "light film grain, shallow depth of field",
+  "camera": "50mm lens, eye level"
+}

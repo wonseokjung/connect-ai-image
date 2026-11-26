@@ -1,0 +1,32 @@
+{
+  "_about": "Image models the workflow builder knows. Licences were read from each Hugging Face model card (cardData.license) on 2026-11-27; 'verified' = we read it there. This is a note, not legal advice. Sizes are the files' byte sizes on Hugging Face. 'memGB' = about how much GPU or unified memory it needs at this precision. Download only from these official repos, and only after you say yes.",
+  "models": [
+    {"id": "flux2-klein-4b", "tested": true, "name": "FLUX.2 [klein] 4B", "family": "flux2", "repo": "Comfy-Org/Flux-2-Klein-4B", "card": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B", "license": "apache-2.0", "commercial": true, "verified": true, "memGB": 16, "steps": 4, "edit": true,
+     "files": [
+       {"dir": "diffusion_models", "file": "flux-2-klein-4b.safetensors", "path": "split_files/diffusion_models/flux-2-klein-4b.safetensors", "bytes": 7751105712},
+       {"dir": "text_encoders", "file": "qwen_3_4b.safetensors", "path": "split_files/text_encoders/qwen_3_4b.safetensors", "bytes": 8044982048},
+       {"dir": "vae", "file": "flux2-vae.safetensors", "path": "split_files/vae/flux2-vae.safetensors", "bytes": 336211292}],
+     "why": "4 steps, edits with reference pictures (characters, restyle, extend), Apache-2.0"},
+    {"id": "flux2-klein-4b-small", "name": "FLUX.2 [klein] 4B, small text encoder", "family": "flux2", "repo": "Comfy-Org/Flux-2-Klein-4B", "card": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B", "license": "apache-2.0", "commercial": true, "verified": true, "memGB": 12, "steps": 4, "edit": true,
+     "files": [
+       {"dir": "diffusion_models", "file": "flux-2-klein-4b.safetensors", "path": "split_files/diffusion_models/flux-2-klein-4b.safetensors", "bytes": 7751105712},
+       {"dir": "text_encoders", "file": "qwen_3_4b_fp4_flux2.safetensors", "path": "split_files/text_encoders/qwen_3_4b_fp4_flux2.safetensors", "bytes": 3848213998},
+       {"dir": "vae", "file": "flux2-vae.safetensors", "path": "split_files/vae/flux2-vae.safetensors", "bytes": 336211292}],
+     "why": "same model with a 4-bit text encoder for 16 GB machines. fp4 needs a recent ComfyUI and may not run on every Mac; not tested here"},
+    {"id": "z-image-turbo", "name": "Z-Image Turbo", "family": "zimage", "repo": "Comfy-Org/Z-Image-Turbo", "card": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo", "license": "apache-2.0", "commercial": true, "verified": true, "memGB": 24, "steps": 8, "edit": false,
+     "files": [
+       {"dir": "diffusion_models", "file": "z_image_turbo_bf16.safetensors", "path": "split_files/diffusion_models/z_image_turbo_bf16.safetensors", "bytes": 12309866400},
+       {"dir": "text_encoders", "file": "qwen_3_4b.safetensors", "path": "split_files/text_encoders/qwen_3_4b.safetensors", "bytes": 8044982048},
+       {"dir": "vae", "file": "ae.safetensors", "path": "split_files/vae/ae.safetensors", "bytes": 335304388}],
+     "why": "8 steps, strong photo look, Apache-2.0. Text only (no reference pictures)"},
+    {"id": "sdxl-base", "tested": true, "name": "Stable Diffusion XL base 1.0", "family": "sdxl", "repo": "stabilityai/stable-diffusion-xl-base-1.0", "card": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0", "license": "openrail++", "commercial": true, "verified": true, "memGB": 10, "steps": 25, "edit": false,
+     "files": [{"dir": "checkpoints", "file": "sd_xl_base_1.0.safetensors", "path": "sd_xl_base_1.0.safetensors", "bytes": 6938078334}],
+     "why": "one 7 GB file, runs on smaller machines, huge community. CreativeML Open RAIL++-M: commercial use allowed, with use restrictions in the licence"},
+    {"id": "flux1-schnell", "name": "FLUX.1 [schnell]", "family": "flux1", "repo": "black-forest-labs/FLUX.1-schnell", "card": "https://huggingface.co/black-forest-labs/FLUX.1-schnell", "license": "apache-2.0", "commercial": true, "verified": true, "memGB": 32, "steps": 4, "edit": false, "builder": false,
+     "files": [{"dir": "diffusion_models", "file": "flux1-schnell.safetensors", "path": "flux1-schnell.safetensors", "bytes": 23782506688}],
+     "why": "listed for reference: the repo asks you to accept terms on Hugging Face first (gated: auto), and it also needs CLIP-L and T5 text encoders. Not built into the workflow builder yet"},
+    {"id": "qwen-image", "name": "Qwen-Image", "family": "qwen-image", "repo": "Qwen/Qwen-Image", "card": "https://huggingface.co/Qwen/Qwen-Image", "license": "apache-2.0", "commercial": true, "verified": true, "memGB": 48, "steps": 30, "edit": false, "builder": false, "files": [],
+     "why": "20B, very good at text inside pictures, Apache-2.0. Needs a large machine; GGUF quantized versions exist from third parties. Not built into the workflow builder yet"}
+  ],
+  "officialOwners": ["black-forest-labs", "Comfy-Org", "stabilityai", "Tongyi-MAI", "Qwen"]
+}
