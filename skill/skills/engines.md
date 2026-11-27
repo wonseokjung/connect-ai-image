@@ -6,7 +6,7 @@
 ## Engines (free first)
 - `comfy` (default): the user's own ComfyUI, 0 won, offline. `--comfy-url` or env `COMFY_URL`. `--model flux2|zimage|sdxl` or a file name.
 - `agent`: the coding agent's own image tool. The first run writes `_agent/jobs.json` (prompt, size, `save_as`). Draw each one with your image tool, save it exactly at `save_as`, run the same command again. If you have no image tool, say so and use comfy.
-- `ego`: image sites the user is signed in to, in Ego Lite. `--engine ego --site gemini` or `chatgpt`. A few pictures per run. Signed out: the kit stops and Ego Lite shows the sign-in page; the user signs in by themselves, then the same command runs again. The report says which site made each picture; follow that site's terms.
+- `browser` (also `ego`): image sites the user is signed in to, in CONNECT AI Browser (first) or Ego Lite. `--engine browser --site gemini` or `chatgpt`; `CONNECT_AI_BROWSER=cab|ego` picks the browser. A few pictures per run. Signed out: the kit stops and the browser shows the sign-in page (in CONNECT AI Browser with the gold banner); the user signs in by themselves, then the same command runs again. The report says which site made each picture; follow that site's terms.
 - Paid image APIs: off.
 
 ## Which model

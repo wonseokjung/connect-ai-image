@@ -182,6 +182,27 @@ await t('contact sheet: a block wider than the sheet wraps at full height; resty
   assert.ok(m.height > 900, 'nine sizes wrap onto more than one line');
 });
 
+await t('browser engine: CONNECT AI Browser makes a new space as the agent image with the plan; Ego Lite as before; never another space', async () => {
+  const E = await import('../lib/engines/ego.mjs');
+  const params = {site: {label: 'Local chat', url: 'http://127.0.0.1:1/', editor: '.ql-editor', signin: '^(sign in)$', answer: 'model-response'}, items: [{key: 'a', ask: 'x', out: path.join(tmp, 'a.png')}], space: '그림 직원 test', timeoutMs: 1000};
+  const cab = E.script(params, {browser: 'cab'}), ego = E.script(params, {browser: 'ego'});
+  const AF = Object.getPrototypeOf(async function () {}).constructor;
+  for (const s of [cab, ego]) { assert.doesNotThrow(() => new AF(s)); assert.ok(!/claimTaskSpace|takeOverTaskSpace|listTaskSpaces/.test(s)); }
+  assert.ok(cab.startsWith('// connect-ai-image on CONNECT AI Browser'));
+  assert.match(cab, /await newTaskSpace\(P\.space\)/); assert.match(cab, /task\.plan\(\["Local chat 열기","그림: a"\]\)/); assert.match(cab, /await __print\(/);
+  assert.match(ego, /await taskSpace\(P\.space\)/); assert.doesNotMatch(ego, /newTaskSpace|task\.plan/);
+  // a fake signed-out site: the page is handed to you, nothing is typed, the space stays yours
+  const calls = [];
+  const page = {goto: async () => calls.push('goto'), waitForTimeout: async () => {}, evaluate: async () => ({signin: true, editor: false, url: 'http://127.0.0.1:1/'}), click: async () => calls.push('click'), keyboard: {type: async () => calls.push('type'), press: async () => calls.push('press')}, screenshot: async () => null, url: async () => ''};
+  const task = {spaceId: 7, page: () => page, plan: async () => calls.push('plan'), step: async () => calls.push('step'), done: async () => calls.push('done'), handOff: async () => calls.push('handOff'), finish: async () => calls.push('finish')};
+  let line = '';
+  const proc = {stdout: {write: (x, cb) => { line += x; if (cb) cb(); return true; }}};
+  await new AF('newTaskSpace', 'process', 'console', cab)(async () => task, proc, {log: () => {}});
+  const r = JSON.parse(line.slice(line.indexOf('__CAIIMG_RESULT__') + 17));
+  assert.equal(r.handedOff, true); assert.equal(r.results[0].status, 'logged-out');
+  assert.ok(calls.includes('handOff') && !calls.includes('type') && !calls.includes('finish'), calls.join(','));
+});
+
 fs.rmSync(tmp, {recursive: true, force: true});
 console.log(`\n  ${n - bad} of ${n} passed\n`);
 process.exit(bad ? 1 : 0);

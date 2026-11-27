@@ -56,7 +56,8 @@ const HELP = `
 
   --engine comfy   (default) your ComfyUI + FLUX.2 [klein] 4B, 0 won. --comfy-url http://127.0.0.1:8188 (or env COMFY_URL)
   --engine agent   your coding agent draws with its own image tool: run once, the agent draws _agent/jobs.json, run again
-  --engine ego     image sites you are signed in to in Ego Lite (--site gemini | chatgpt). You sign in; a few pictures per run
+  --engine browser image sites you are signed in to in CONNECT AI Browser, or Ego Lite (--site gemini | chatgpt; --engine ego is the same).
+                   You sign in; a few pictures per run. CONNECT_AI_BROWSER=cab|ego picks the browser
   --model          comfy model family or file: flux2 (default if present), zimage, sdxl
   --out <folder>   run folder (default out/<date>_<name>/). --seed N, --steps N, --no-open
 
@@ -121,7 +122,7 @@ async function main() {
     log(`  report   ${show(r.report)}`);
     log(`  hand-off ${show(path.join(r.outDir, 'handoff', 'images.json'))}  (for connect-ai-writer and connect-ai-marketer; nothing is posted)`);
     const egoWait = r.pending.length && r.pending[0].waiting === 'ego';
-    if (egoWait && r.ledger.ego?.at(-1)?.handedOff) log(dimmed(`  Ego Lite 에서 직접 로그인한 다음, 같은 명령을 한 번 더 돌려 주세요. 비밀번호는 우리가 절대 치지 않아요.`));
+    if (egoWait && r.ledger.ego?.at(-1)?.handedOff) log(dimmed(`  ${r.ledger.ego.at(-1).browser || '브라우저'} 에서 직접 로그인한 다음, 같은 명령을 한 번 더 돌려 주세요. 비밀번호는 우리가 절대 치지 않아요.`));
     else if (egoWait) log(dimmed(`  사이트가 그림을 안 줬어요(report.md 에 사이트가 한 말이 있어요). 잠시 뒤 같은 명령을 다시 돌리거나 --engine comfy 로 그려 주세요.`));
     else if (r.pending.length) log(dimmed(`  에이전트 차례예요: ${show(path.join(r.outDir, '_agent', 'jobs.json'))} 를 읽고 그림마다 image.png 로 저장한 뒤, 같은 명령을 한 번 더 돌려 주세요.`));
     else log(fails ? dimmed('  빨간 그림은 쓰지 마세요. 같은 명령을 다시 돌리면 그 그림만 새로 그려요.') : dimmed('  다 됐어요. 시트를 한번 보세요. 올리는 건 직접 보신 다음에만 해요.'));

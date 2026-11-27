@@ -71,7 +71,7 @@ Measure your own with `npx connect-ai-image doctor --bench`.
 |---|---|---|
 | `comfy` (default) | 0 won, works offline | your own ComfyUI: FLUX.2 [klein] 4B, SDXL, Z-Image |
 | `agent` | inside the agent plan you already pay for | your agent has an image tool. It gets one prompt file per picture and draws them |
-| `ego` | your own account | the Gemini app or ChatGPT, signed in in Ego Lite. A few pictures per run; no bulk runs, no getting around a site's limits |
+| `browser` (or `ego`) | your own account | the Gemini app or ChatGPT, signed in in your browser: [CONNECT AI Browser](https://github.com/wonseokjung/connect-ai-browser) when it is installed, else Ego Lite. A few pictures per run; no bulk runs, no getting around a site's limits |
 
 Paid image APIs are off, and there is no switch to turn them on.
 

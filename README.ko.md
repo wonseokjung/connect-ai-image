@@ -71,7 +71,7 @@ npx github:wonseokjung/connect-ai-image install-skill
 |---|---|---|
 | `comfy`(기본) | 0원, 인터넷 없어도 돼요 | 내 컴퓨터 ComfyUI. FLUX.2 [klein] 4B, SDXL, Z-Image |
 | `agent` | 쓰고 계신 에이전트 요금 안에서 | 에이전트에 그림 그리는 도구가 있을 때. 그림마다 프롬프트 파일을 만들어 두면 에이전트가 그려서 넣어요 |
-| `ego` | 내 계정 그대로 | 에고 라이트에 로그인해 둔 제미나이 앱, 챗GPT. 한 번에 몇 장만요. 대량으로 돌리거나 사이트 제한을 피하는 건 안 해요 |
+| `browser` (또는 `ego`) | 내 계정 그대로 | 브라우저에 로그인해 둔 제미나이 앱, 챗GPT. [CONNECT AI Browser](https://github.com/wonseokjung/connect-ai-browser)가 깔려 있으면 그걸 쓰고, 없으면 에고 라이트를 써요. 한 번에 몇 장만요. 대량으로 돌리거나 사이트 제한을 피하는 건 안 해요 |
 
 유료 이미지 API는 꺼져 있어요. 켜는 옵션도 없어요.
 
