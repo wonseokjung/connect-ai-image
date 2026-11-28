@@ -1,5 +1,5 @@
 {
-  "_about": "Image sites the browser engine (also called ego) can use in CONNECT AI Browser or Ego Lite, in YOUR account, signed in by you. We never type a password or a code. One new task space per run, closed at the end. Personal use only: follow each site's terms, no bulk runs (at most 'max' pictures per run), and nothing that gets around a site's limits. If a site changes its page, these selectors may need an update.",
+  "_about": "Image sites the browser engine (also called ego) can use in ELDO or Ego Lite, in YOUR account, signed in by you. We never type a password or a code. One new task space per run, closed at the end. Personal use only: follow each site's terms, no bulk runs (at most 'max' pictures per run), and nothing that gets around a site's limits. If a site changes its page, these selectors may need an update.",
   "gemini": {
     "label": "Gemini app",
     "url": "https://gemini.google.com/app",

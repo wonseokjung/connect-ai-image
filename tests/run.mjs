@@ -182,13 +182,13 @@ await t('contact sheet: a block wider than the sheet wraps at full height; resty
   assert.ok(m.height > 900, 'nine sizes wrap onto more than one line');
 });
 
-await t('browser engine: CONNECT AI Browser makes a new space as the agent image with the plan; Ego Lite as before; never another space', async () => {
+await t('browser engine: ELDO makes a new space as the agent image with the plan; Ego Lite as before; never another space', async () => {
   const E = await import('../lib/engines/ego.mjs');
   const params = {site: {label: 'Local chat', url: 'http://127.0.0.1:1/', editor: '.ql-editor', signin: '^(sign in)$', answer: 'model-response'}, items: [{key: 'a', ask: 'x', out: path.join(tmp, 'a.png')}], space: '그림 직원 test', timeoutMs: 1000};
   const cab = E.script(params, {browser: 'cab'}), ego = E.script(params, {browser: 'ego'});
   const AF = Object.getPrototypeOf(async function () {}).constructor;
   for (const s of [cab, ego]) { assert.doesNotThrow(() => new AF(s)); assert.ok(!/claimTaskSpace|takeOverTaskSpace|listTaskSpaces/.test(s)); }
-  assert.ok(cab.startsWith('// connect-ai-image on CONNECT AI Browser'));
+  assert.ok(cab.startsWith('// connect-ai-image on ELDO'));
   assert.match(cab, /await newTaskSpace\(P\.space\)/); assert.match(cab, /task\.plan\(\["Local chat 열기","그림: a"\]\)/); assert.match(cab, /await __print\(/);
   assert.match(ego, /await taskSpace\(P\.space\)/); assert.doesNotMatch(ego, /newTaskSpace|task\.plan/);
   // a fake signed-out site: the page is handed to you, nothing is typed, the space stays yours

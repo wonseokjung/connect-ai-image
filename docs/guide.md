@@ -5,7 +5,7 @@ Every command runs as `npx connect-ai-image <command>` (or `npx github:wonseokju
 ## Start
 | Command | What it does |
 |---|---|
-| `doctor [--comfy-url URL] [--bench]` | Your computer (OS, chip or graphics card, memory, free disk), Node, ComfyUI, the model files it can see and their licence, agents, CONNECT AI Browser and Ego Lite. `--bench` draws two 1024x1024 pictures per model and saves the seconds to `~/.connect-ai/connect-ai-image/bench.json`. |
+| `doctor [--comfy-url URL] [--bench]` | Your computer (OS, chip or graphics card, memory, free disk), Node, ComfyUI, the model files it can see and their licence, agents, ELDO and Ego Lite. `--bench` draws two 1024x1024 pictures per model and saves the seconds to `~/.connect-ai/connect-ai-image/bench.json`. |
 | `demo` | The whole flow with no model: the guard on five prompts, then nine platform sizes from pictures drawn earlier (replayed, and the report says so). |
 | `models [words]` | Three models that fit this computer, with licence, download size and speed, plus a live Hugging Face list (text-to-image, by downloads, licence from each card). |
 | `models get <id> --comfy-dir <folder> [--yes]` | Files, sizes and the official repo. Downloads only with `--yes`. |
@@ -31,7 +31,7 @@ Sizes (`--for`): `naver_blog` 966x644, `threads` 1080x1350, `x` 1600x900, `linke
 |---|---|
 | `--engine comfy` (default) | Your ComfyUI. `--comfy-url` or env `COMFY_URL` (default `http://127.0.0.1:8188`). `--model flux2\|zimage\|sdxl` or a file name. `--seed`, `--steps`. |
 | `--engine agent` | Writes `_agent/jobs.json`. Your agent draws each picture with its own image tool and saves it at `save_as`. Run the same command again. |
-| `--engine browser --site gemini\|chatgpt` | Draws in the site you are signed in to in CONNECT AI Browser (cab, as the agent `image`), or Ego Lite when cab is not installed (`--engine ego` is the same; `CONNECT_AI_BROWSER=cab\|ego` picks one), a few pictures per run, in one new task space that is closed at the end. Signed out: stops and hands you the page. |
+| `--engine browser --site gemini\|chatgpt` | Draws in the site you are signed in to in ELDO (cab, as the agent `image`), or Ego Lite when cab is not installed (`--engine ego` is the same; `CONNECT_AI_BROWSER=cab\|ego` picks one), a few pictures per run, in one new task space that is closed at the end. Signed out: stops and hands you the page. |
 
 ## Work with other employees
 | Command | What it does |

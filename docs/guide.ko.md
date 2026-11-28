@@ -30,7 +30,7 @@
 |---|---|
 | `--engine comfy` (기본) | 내 ComfyUI. `--comfy-url` 이나 `COMFY_URL`. `--model flux2\|zimage\|sdxl`. |
 | `--engine agent` | `_agent/jobs.json` 을 만들어 두면 에이전트가 자기 그림 도구로 그려서 `save_as` 에 넣어요. 같은 명령을 한 번 더 돌리면 돼요. |
-| `--engine browser --site gemini\|chatgpt` | 브라우저에 로그인해 둔 사이트로 몇 장만 그려요. CONNECT AI Browser(`image` 에이전트)가 있으면 그걸 쓰고, 없으면 에고 라이트를 써요. `--engine ego` 도 같아요. 새 작업 공간 하나에서 하고 끝나면 닫아요. 로그인이 안 돼 있으면 멈추고 그 화면을 넘겨요. |
+| `--engine browser --site gemini\|chatgpt` | 브라우저에 로그인해 둔 사이트로 몇 장만 그려요. ELDO(`image` 에이전트)가 있으면 그걸 쓰고, 없으면 에고 라이트를 써요. `--engine ego` 도 같아요. 새 작업 공간 하나에서 하고 끝나면 닫아요. 로그인이 안 돼 있으면 멈추고 그 화면을 넘겨요. |
 
 ## 다른 직원이랑
 | 명령 | 하는 일 |

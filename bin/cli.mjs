@@ -56,7 +56,7 @@ const HELP = `
 
   --engine comfy   (default) your ComfyUI + FLUX.2 [klein] 4B, 0 won. --comfy-url http://127.0.0.1:8188 (or env COMFY_URL)
   --engine agent   your coding agent draws with its own image tool: run once, the agent draws _agent/jobs.json, run again
-  --engine browser image sites you are signed in to in CONNECT AI Browser, or Ego Lite (--site gemini | chatgpt; --engine ego is the same).
+  --engine browser image sites you are signed in to in ELDO, or Ego Lite (--site gemini | chatgpt; --engine ego is the same).
                    You sign in; a few pictures per run. CONNECT_AI_BROWSER=cab|ego picks the browser
   --model          comfy model family or file: flux2 (default if present), zimage, sdxl
   --out <folder>   run folder (default out/<date>_<name>/). --seed N, --steps N, --no-open
