@@ -1,7 +1,7 @@
 {
   "name": "connect-ai-image",
   "version": "0.1.0",
-  "description": "Your AI image employee, free first. One sentence in, pictures for every platform out (Naver blog, Threads, X, LinkedIn, Instagram feed and story, YouTube thumbnail base, Shorts), drawn on your own computer with ComfyUI + FLUX.2 [klein] 4B (0 won, offline) or by the image tool inside the coding agent you already pay for. Brand series from one style sheet, a made-up character kept the same across scenes, restyle, extend to another shape, checks (size, empty or black, near-duplicates), a guard (no real people, no fake screenshots or numbers, only your own words in a picture), a contact sheet and a report. Never posts by itself.",
+  "description": "Your AI image automation agent, free first. One sentence in, pictures for every platform out (Naver blog, Threads, X, LinkedIn, Instagram feed and story, YouTube thumbnail base, Shorts), drawn on your own computer with ComfyUI + FLUX.2 [klein] 4B (0 won, offline) or by the image tool inside the coding agent you already pay for. Brand series from one style sheet, a made-up character kept the same across scenes, restyle, extend to another shape, checks (size, empty or black, near-duplicates), a guard (no real people, no fake screenshots or numbers, only your own words in a picture), a contact sheet and a report. Never posts by itself.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "author": "CONNECT AI LAB",
@@ -56,6 +56,8 @@
     "agent-skill",
     "claude-code",
     "codex",
-    "antigravity"
+    "antigravity",
+    "ai-agent",
+    "automation-agent"
   ]
 }

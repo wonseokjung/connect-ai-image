@@ -1,11 +1,11 @@
-<p align="center"><img src="docs/banner.jpg" width="100%" alt="AI Mentor Jay, the AI Image Employee by CONNECT AI LAB"></p>
+<p align="center"><img src="docs/banner.jpg" width="100%" alt="AI Mentor Jay, the AI Image Agent by CONNECT AI LAB"></p>
 
 <p align="center">
   <b>CONNECT AI LAB</b> · AI education for everyone · 모두를 위한 AI 교육<br>
   <a href="https://wonseokjung.github.io/connect-ai-image/"><b>Follow along with the textbook</b></a> · <a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube: CONNECT AI LAB</a> · <a href="https://www.aicitybuilders.com/vibecoding">Course: Visual Vibe Coding</a> · <a href="README.ko.md">한국어</a>
 </p>
 
-# connect-ai-image: the AI Image Employee
+# connect-ai-image: the AI Image Agent
 
 **Give it one sentence, and it draws a picture sized for every platform: Naver blog, Threads, X, LinkedIn, Instagram, a YouTube thumbnail base and a Shorts cover. On your own computer, for free.**
 
@@ -15,7 +15,7 @@ npx github:wonseokjung/connect-ai-image install-skill
 
 Paste that line into your agent's chat (Claude Code, Codex, Antigravity, Cursor) and ask it to install. Then open a new chat and say: "Draw an Instagram feed picture for my cafe."
 
-You need [Node.js](https://nodejs.org) 20.9 or newer and a coding agent. To draw for free on your own computer you also need [ComfyUI](https://github.com/comfyanonymous/ComfyUI) and one model, and this employee looks at your computer and tells you which one. No paid API key.
+You need [Node.js](https://nodejs.org) 20.9 or newer and a coding agent. To draw for free on your own computer you also need [ComfyUI](https://github.com/comfyanonymous/ComfyUI) and one model, and this agent looks at your computer and tells you which one. No paid API key.
 
 <p align="center">
   <img src="skill/assets/painter/greet.gif" width="68" alt="Court painter, greeting">&nbsp;
@@ -43,7 +43,7 @@ Everything below ran for real on my two Macs (Apple M5 Max, 64 GB). Under each p
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="docs/showcase/ego-gemini.jpg" width="100%" alt="Gemini in Ego Lite"><br><b>Sites you are signed in to</b><br><sub>Drawn in the Gemini app I am signed in to in Ego Lite, downloaded into the run folder. 31 to 34 seconds for one (measured twice). Signed out: it stops and hands you the sign-in page. It never types a password.</sub></td>
-<td width="50%" valign="top"><img src="docs/showcase/writer.jpg" width="100%" alt="With the AI Writing Employee"><br><b>With the AI Writing Employee</b> · <a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a><br><sub>It reads a writer post, finds the parts with no picture and the <code>[image: gen ...]</code> lines, draws them and writes them back. My video frames stay. Run the writer's build and they are in the preview.</sub></td>
+<td width="50%" valign="top"><img src="docs/showcase/writer.jpg" width="100%" alt="With the AI Writing Agent"><br><b>With the AI Writing Agent</b> · <a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a><br><sub>It reads a writer post, finds the parts with no picture and the <code>[image: gen ...]</code> lines, draws them and writes them back. My video frames stay. Run the writer's build and they are in the preview.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="docs/showcase/studio.jpg" width="100%" alt="AI Image Studio"><br><b>An image service on your computer</b><br><sub>Run <code>serve</code> and open <code>http://127.0.0.1:8787</code> in your browser. Type a prompt (Korean works too) or upload a picture, get it back in your style. Only on your computer unless you say otherwise.</sub></td>
@@ -85,7 +85,7 @@ The guard stops prompts that ask for these before anything is drawn. After drawi
 
 ## Where the results are
 
-In `out/<date>_<name>/`: a folder per platform, `contact_sheet.jpg`, `report.md` (engine, model, seconds, licence), and `handoff/images.json`, which the AI Writing Employee and the AI Marketing Team pick up. You post after you have looked at the sheet. This employee never posts anything.
+In `out/<date>_<name>/`: a folder per platform, `contact_sheet.jpg`, `report.md` (engine, model, seconds, licence), and `handoff/images.json`, which the AI Writing Agent and the AI Marketing Team pick up. You post after you have looked at the sheet. This agent never posts anything.
 
 Want to look first, with no model? `npx github:wonseokjung/connect-ai-image demo`. No AI model runs in the demo. It replays pictures drawn earlier, and each one says which model drew it, on which computer, in how many seconds.
 
@@ -94,26 +94,26 @@ Want to look first, with no model? `npx github:wonseokjung/connect-ai-image demo
 `serve` only opens on your own computer by default. Putting it on the internet is a separate step, done only when you say yes. When you ask your agent, ask for three things with it: sign-in, a daily limit per person, and keeping the drawing computer (ComfyUI) unreachable from outside. Site accounts (the ego engine) are for personal use, never for a service.
 
 <!-- team:start -->
-## CONNECT AI LAB's 14 AI employees · ELDO Browser
+## CONNECT AI LAB's AI Agent Team (14) · ELDO Browser
 
-I build AI employees in the open, one by one. Grab the one you need, or browse and hire all 14 with [ELDO Browser](https://eldobrowser.com) and [`wonseokjung/eldo`](https://github.com/wonseokjung/eldo) (`npx github:wonseokjung/eldo`).
+I build AI agents in the open, one by one. Grab the one you need, or browse and hire all 14 with [ELDO Browser](https://eldobrowser.com) and [`wonseokjung/eldo`](https://github.com/wonseokjung/eldo) (`npx github:wonseokjung/eldo`).
 
 <table>
-<tr><td width="34%" valign="top"><b>ELDO Browser · Open-Source Hub</b><br><a href="https://eldobrowser.com"><code>eldobrowser.com</code></a> · <a href="https://github.com/wonseokjung/eldo"><code>eldo</code></a></td><td valign="top">The free Browser for AI Agents (Apple Notarized macOS &amp; Windows). Sign in once; AI employees work in isolated gold spaces and hand off auth and payments to you.</td></tr>
-<tr><td width="34%" valign="top"><b>AI autonomous company HQ</b><br><a href="https://github.com/wonseokjung/connect-ai-autonomous-company"><code>connect-ai-autonomous-company</code></a></td><td valign="top">Local AI company OS connecting your life, AI employees, automations, and ELDO browser.</td></tr>
-<tr><td width="34%" valign="top"><b>AI developer</b><br><a href="https://github.com/wonseokjung/connect-ai-developer"><code>connect-ai-developer</code></a></td><td valign="top">One sentence in, a service with sign-up, database, test payments, GitHub and deploy plans out.</td></tr>
-<tr><td width="34%" valign="top"><b>AI accountant</b><br><a href="https://github.com/wonseokjung/connect-ai-accountant"><code>connect-ai-accountant</code></a></td><td valign="top">Receipts, 홈택스, card and bank in. A monthly sheet and a package for your tax accountant out.</td></tr>
-<tr><td width="34%" valign="top"><b>AI marketing team</b><br><a href="https://github.com/wonseokjung/connect-ai-marketer"><code>connect-ai-marketer</code></a></td><td valign="top">8 AI teammates handling replies, social listening and YouTube uploads 24/7 in your browser.</td></tr>
-<tr><td width="34%" valign="top"><b>AI writer</b><br><a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a></td><td valign="top">Give it one video or topic; it researches and writes platform posts in your voice, with pictures.</td></tr>
-<tr><td width="34%" valign="top"><b>AI business analyst</b><br><a href="https://github.com/wonseokjung/reversebusiness"><code>reversebusiness</code></a></td><td valign="top">Give it a website URL, and it breaks down how that business makes money and designs your version.</td></tr>
-<tr><td width="34%" valign="top"><b>AI image director</b> · <b>this one</b><br><a href="https://github.com/wonseokjung/connect-ai-image"><code>connect-ai-image</code></a></td><td valign="top">Free-first local ComfyUI + FLUX or logged-in browser image series for every platform.</td></tr>
-<tr><td width="34%" valign="top"><b>AI presentation slides</b><br><a href="https://github.com/wonseokjung/connect-ai-slides-web"><code>connect-ai-slides-web</code></a></td><td valign="top">Turn a few lines or an old PPT into a motion-first 3D web deck and a real PowerPoint (.pptx) file.</td></tr>
-<tr><td width="34%" valign="top"><b>AI 3D web studio</b><br><a href="https://github.com/wonseokjung/connect-ai-three"><code>connect-ai-three</code></a></td><td valign="top">Say it, get an interactive Three.js 3D web page and a frame-exact film from one spec.</td></tr>
-<tr><td width="34%" valign="top"><b>AI motion designer</b><br><a href="https://github.com/wonseokjung/connect-ai-motion"><code>connect-ai-motion</code></a></td><td valign="top">Give it a few lines of text, and it makes a 16:9 and 9:16 motion graphics video. No footage needed.</td></tr>
-<tr><td width="34%" valign="top"><b>AI video editor</b><br><a href="https://github.com/wonseokjung/connect-ai-video-motion"><code>connect-ai-video-motion</code></a></td><td valign="top">Give it your video, and it puts 80 body-aware motion graphics in the empty space around you.</td></tr>
-<tr><td width="34%" valign="top"><b>AI XR developer</b><br><a href="https://github.com/wonseokjung/connect-ai-xr"><code>connect-ai-xr</code></a></td><td valign="top">Give it one sentence, and it makes a WebXR app for Meta Quest passthrough AR, VR, and desktop.</td></tr>
-<tr><td width="34%" valign="top"><b>AI product photographer</b><br><a href="https://github.com/wonseokjung/connect-ai-product-photo"><code>connect-ai-product-photo</code></a></td><td valign="top">Drop phone product photos in a folder and get platform-ready studio shots keeping real sharp labels.</td></tr>
-<tr><td width="34%" valign="top"><b>AI global localizer</b><br><a href="https://github.com/wonseokjung/connect-ai-localizer"><code>connect-ai-localizer</code></a></td><td valign="top">Rewrite your Korean post or subtitles natively for English, Japanese and Spanish in your own voice.</td></tr>
+<tr><td width="34%" valign="top"><b>ELDO Browser · Open-Source Hub</b><br><a href="https://eldobrowser.com"><code>eldobrowser.com</code></a> · <a href="https://github.com/wonseokjung/eldo"><code>eldo</code></a></td><td valign="top">The free Browser for AI Agents (Apple Notarized macOS &amp; Windows). Sign in once; AI agents work in isolated gold spaces and hand off auth and payments to you.</td></tr>
+<tr><td width="34%" valign="top"><b>AI autonomous company HQ</b><br><a href="https://github.com/wonseokjung/connect-ai-autonomous-company"><code>connect-ai-autonomous-company</code></a></td><td valign="top">Local AI company OS connecting your life, AI agents, automations, and ELDO browser.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Developer Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-developer"><code>connect-ai-developer</code></a></td><td valign="top">One sentence in, a service with sign-up, database, test payments, GitHub and deploy plans out.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Accounting Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-accountant"><code>connect-ai-accountant</code></a></td><td valign="top">Receipts, 홈택스, card and bank in. A monthly sheet and a package for your tax accountant out.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Marketing Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-marketer"><code>connect-ai-marketer</code></a></td><td valign="top">8 AI teammates handling replies, social listening and YouTube uploads 24/7 in your browser.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Writing Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-writer"><code>connect-ai-writer</code></a></td><td valign="top">Give it one video or topic; it researches and writes platform posts in your voice, with pictures.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Business Analysis Agent</b><br><a href="https://github.com/wonseokjung/reversebusiness"><code>reversebusiness</code></a></td><td valign="top">Give it a website URL, and it breaks down how that business makes money and designs your version.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Image Agent</b> · <b>this one</b><br><a href="https://github.com/wonseokjung/connect-ai-image"><code>connect-ai-image</code></a></td><td valign="top">Free-first local ComfyUI + FLUX or logged-in browser image series for every platform.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Presentation Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-slides-web"><code>connect-ai-slides-web</code></a></td><td valign="top">Turn a few lines or an old PPT into a motion-first 3D web deck and a real PowerPoint (.pptx) file.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Web 3D Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-three"><code>connect-ai-three</code></a></td><td valign="top">Say it, get an interactive Three.js 3D web page and a frame-exact film from one spec.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Motion Graphics Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-motion"><code>connect-ai-motion</code></a></td><td valign="top">Give it a few lines of text, and it makes a 16:9 and 9:16 motion graphics video. No footage needed.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Video Editing Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-video-motion"><code>connect-ai-video-motion</code></a></td><td valign="top">Give it your video, and it puts 80 body-aware motion graphics in the empty space around you.</td></tr>
+<tr><td width="34%" valign="top"><b>AI XR Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-xr"><code>connect-ai-xr</code></a></td><td valign="top">Give it one sentence, and it makes a WebXR app for Meta Quest passthrough AR, VR, and desktop.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Product Photo Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-product-photo"><code>connect-ai-product-photo</code></a></td><td valign="top">Drop phone product photos in a folder and get platform-ready studio shots keeping real sharp labels.</td></tr>
+<tr><td width="34%" valign="top"><b>AI Localization Agent</b><br><a href="https://github.com/wonseokjung/connect-ai-localizer"><code>connect-ai-localizer</code></a></td><td valign="top">Rewrite your Korean post or subtitles natively for English, Japanese and Spanish in your own voice.</td></tr>
 </table>
 <!-- team:end -->
 
@@ -128,6 +128,6 @@ I teach how to build tools like this with your own AI agent in [Visual Vibe Codi
 <table><tr>
 <td width="140" valign="top"><img src="docs/brand/jay.jpg" width="128" alt="AI Mentor Jay"></td>
 <td valign="top"><b>Made by AI Mentor Jay</b> · CONNECT AI LAB<br>
-More AI employees are coming, one open-source release at a time. I show how I build each one on YouTube and in my course.<br>
+More AI agents are coming, one open-source release at a time. I show how I build each one on YouTube and in my course.<br>
 <a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube</a> · <a href="https://www.aicitybuilders.com/vibecoding">Visual Vibe Coding</a> · <a href="https://github.com/wonseokjung">More open source</a></td>
 </tr></table>

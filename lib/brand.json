@@ -1,8 +1,8 @@
 {
   "kit": "connect-ai-image",
   "employee": {
-    "ko": "AI 이미지 직원",
-    "en": "AI image employee"
+    "ko": "AI 이미지 에이전트",
+    "en": "AI Image Agent"
   },
   "by": "AI Mentor Jay",
   "brand": "CONNECT AI LAB",

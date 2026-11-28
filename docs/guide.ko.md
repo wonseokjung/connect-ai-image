@@ -32,13 +32,13 @@
 | `--engine agent` | `_agent/jobs.json` 을 만들어 두면 에이전트가 자기 그림 도구로 그려서 `save_as` 에 넣어요. 같은 명령을 한 번 더 돌리면 돼요. |
 | `--engine browser --site gemini\|chatgpt` | 브라우저에 로그인해 둔 사이트로 몇 장만 그려요. ELDO(`image` 에이전트)가 있으면 그걸 쓰고, 없으면 에고 라이트를 써요. `--engine ego` 도 같아요. 새 작업 공간 하나에서 하고 끝나면 닫아요. 로그인이 안 돼 있으면 멈추고 그 화면을 넘겨요. |
 
-## 다른 직원이랑
+## 다른 에이전트랑
 | 명령 | 하는 일 |
 |---|---|
 | `writer <글쓰기 결과 폴더> [--sections]` | `image-plan.json` 을 만들어요. `[image: gen ...]` 줄마다, `--sections` 면 그림 없는 `##` 칸이나 `---` 칸마다 하나씩. 칸마다 `prompt` 를 써 주세요. |
-| `writer <글쓰기 결과 폴더> --draw [--style s]` | AI 글쓰기 직원 크기로 그려서 `source/files/` 에 넣고 `post.md` 에 `[image: file ...]` 줄을 넣어요(원래 글은 `post.before-image.md`). 그다음 AI 글쓰기 직원 `build`. |
-| `hook --out {out} --w {w} --h {h}` | AI 글쓰기 직원 `imageHook.command` 용. 문장은 표준 입력으로 받고 PNG 하나를 내요. |
-| `handoff/images.json` | 결과 폴더마다 있어요. AI 글쓰기 직원이랑 AI 마케터 직원이 이어받아요. 그림마다 `ai_generated`, 엔진, 모델, 라이선스가 있고 `posted` 는 항상 false 예요. |
+| `writer <글쓰기 결과 폴더> --draw [--style s]` | AI 글쓰기 에이전트 크기로 그려서 `source/files/` 에 넣고 `post.md` 에 `[image: file ...]` 줄을 넣어요(원래 글은 `post.before-image.md`). 그다음 AI 글쓰기 에이전트 `build`. |
+| `hook --out {out} --w {w} --h {h}` | AI 글쓰기 에이전트 `imageHook.command` 용. 문장은 표준 입력으로 받고 PNG 하나를 내요. |
+| `handoff/images.json` | 결과 폴더마다 있어요. AI 글쓰기 에이전트랑 AI 마케팅 에이전트가 이어받아요. 그림마다 `ai_generated`, 엔진, 모델, 라이선스가 있고 `posted` 는 항상 false 예요. |
 
 ## 서비스
 `serve [--port 8787] [--host 127.0.0.1]`: 페이지 하나랑 `POST /api/draw`(`{prompt, style, size, image?}`). 그리기 전에 먼저 막을 건 막고, 한 번에 하나씩 그려요. 그림은 `out/service/` 에 쌓여요.

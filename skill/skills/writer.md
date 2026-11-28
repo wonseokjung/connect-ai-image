@@ -1,6 +1,6 @@
 # Pictures for a connect-ai-writer post
 
-The writer makes pictures from the user's real material first. This employee fills the gaps with AI pictures.
+The writer makes pictures from the user's real material first. This agent fills the gaps with AI pictures.
 
 1. `IMG writer <writer run folder> --sections` writes `image-plan.json`: one slot per `[image: gen ...]` line, and (with `--sections`) one per `##` section or `---` part that has no picture yet.
 2. Write a `"prompt"` in each slot: a picture to SEE that fits the section (things, place, light). No real people, no screenshots, no numbers, no words.

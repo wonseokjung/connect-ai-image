@@ -1,4 +1,4 @@
-// Renders the CONNECT AI LAB 20x20 pixel 도화서 화원 (Joseon court painter), the mascot of the AI Image Employee.
+// Renders the CONNECT AI LAB 20x20 pixel 도화서 화원 (Joseon court painter), the mascot of the AI Image Agent.
 // 4 moods (greet, draw, check, done): animated GIF + PNG icons, 1080x72 chat nameplates, and painter.json
 // in the CONNECT AI HQ PixelCrew format. The mascot is for chat only: it is never put inside a user's picture.
 // Run: node scripts/render-painter.mjs
@@ -204,7 +204,7 @@ async function writeAnimatedGif(svgs, width, height, delays, outPath) {
 
 async function main() {
   fs.mkdirSync(OUT_DIR, {recursive: true});
-  const hqExport = {id: 'image_painter', name: '도화서 화원 (AI 이미지 직원)', pattern: 'changho', size: 20, pal: PAL, frames: {}};
+  const hqExport = {id: 'image_painter', name: '도화서 화원 (AI 이미지 에이전트)', pattern: 'changho', size: 20, pal: PAL, frames: {}};
   for (const [mood, cfg] of Object.entries(ANIM_FRAMES)) {
     for (const g of cfg.grids) if (g.length !== 20 || g.some((r) => r.length !== 20)) throw new Error(mood + ': grid is not 20x20');
     hqExport.frames[mood] = cfg.grids[0];

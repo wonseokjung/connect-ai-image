@@ -33,7 +33,7 @@ Sizes (`--for`): `naver_blog` 966x644, `threads` 1080x1350, `x` 1600x900, `linke
 | `--engine agent` | Writes `_agent/jobs.json`. Your agent draws each picture with its own image tool and saves it at `save_as`. Run the same command again. |
 | `--engine browser --site gemini\|chatgpt` | Draws in the site you are signed in to in ELDO (cab, as the agent `image`), or Ego Lite when cab is not installed (`--engine ego` is the same; `CONNECT_AI_BROWSER=cab\|ego` picks one), a few pictures per run, in one new task space that is closed at the end. Signed out: stops and hands you the page. |
 
-## Work with other employees
+## Work with other agents
 | Command | What it does |
 |---|---|
 | `writer <writer run> [--sections]` | Writes `image-plan.json`: one slot per `[image: gen ...]` line, and with `--sections` per `##` section or `---` part with no picture. Write a `prompt` in each. |

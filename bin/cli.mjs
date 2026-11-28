@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// connect-ai-image: the AI image employee. Free first: your own ComfyUI + FLUX.2 [klein] 4B (0 won, offline),
+// connect-ai-image: the AI image agent. Free first: your own ComfyUI + FLUX.2 [klein] 4B (0 won, offline),
 // or the image tool inside the coding agent you already pay for. Every size, checked, with a contact sheet.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,7 +22,7 @@ const show = (f) => { const r = path.relative(process.cwd(), f); return q(r.star
 
 function hello() {
   log(banner());
-  log('  Your AI image employee. ' + gold('One sentence in, every size out, checked.') + dimmed('  한 문장이면 플랫폼마다 그림이 나와요, 무료로'));
+  log('  Your AI image agent. ' + gold('One sentence in, every size out, checked.') + dimmed('  한 문장이면 플랫폼마다 그림이 나와요, 무료로'));
   log('');
 }
 function openFile(f) {
@@ -261,7 +261,7 @@ async function main() {
       const r = await W.draw(path.resolve(run), {style: loadStyle(opt('style')), ...common()});
       finish(r);
       for (const p of r.placed) log(`  ${p.platform.padEnd(10)} ${p.marker}`);
-      log(dimmed(`  post.md 에 그림 줄을 넣었어요(원본은 post.before-image.md). 이제 AI 글쓰기 직원으로 build 를 돌리면 미리보기에 들어가요.`));
+      log(dimmed(`  post.md 에 그림 줄을 넣었어요(원본은 post.before-image.md). 이제 AI 글쓰기 에이전트로 build 를 돌리면 미리보기에 들어가요.`));
       return;
     }
     case 'models': {

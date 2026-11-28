@@ -16,7 +16,7 @@ connect-ai-image is source available by CONNECT AI LAB under MIT with the Common
 | Ego Lite (`ego-browser`) | lite.ego.app | its own terms | Optional. Called as a separate program for the browser engine when cab is not here. Not bundled |
 | Gemini app, ChatGPT | gemini.google.com, chatgpt.com | each site's terms | Optional, through your own signed-in account in ELDO or Ego Lite. Pictures follow that site's terms; Gemini pictures carry Google's SynthID watermark |
 | Skill installer, banner, browser bridge pattern, pixel crew format | connect-ai-writer, connect-ai-marketer, connect-ai-motion (CONNECT AI LAB) | MIT | Ours, reused |
-| Other employees | connect-ai-writer, connect-ai-marketer (CONNECT AI LAB) | MIT | Optional. Read and written through files (`handoff/images.json`, the writer run folder), never bundled |
+| Other agents | connect-ai-writer, connect-ai-marketer (CONNECT AI LAB) | MIT | Optional. Read and written through files (`handoff/images.json`, the writer run folder), never bundled |
 | Skill folder layout | anthropics/skills | Apache-2.0 | Reference for a router `skill/SKILL.md` with sub-skill files in `skill/skills/` |
 | `styles/`, `examples/` | CONNECT AI LAB | ours (this licence) | Ours. Gold Hour Coffee and Seo-a are made up |
 | `examples/gallery/` | drawn by this tool with FLUX.2 [klein] 4B (Apache-2.0) on CONNECT AI LAB's computer | ours (this licence) | Replayed by `demo`. `provenance.json` says the model, machine, seconds and seed of each |
