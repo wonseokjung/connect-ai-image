@@ -204,7 +204,7 @@ async function writeAnimatedGif(svgs, width, height, delays, outPath) {
 
 async function main() {
   fs.mkdirSync(OUT_DIR, {recursive: true});
-  const hqExport = {id: 'image_painter', name: '도화서 화원 (AI 이미지 에이전트)', pattern: 'changho', size: 20, pal: PAL, frames: {}};
+  const hqExport = {id: 'image_painter', name: '도화서 화원 (이미지 AI 에이전트)', pattern: 'changho', size: 20, pal: PAL, frames: {}};
   for (const [mood, cfg] of Object.entries(ANIM_FRAMES)) {
     for (const g of cfg.grids) if (g.length !== 20 || g.some((r) => r.length !== 20)) throw new Error(mood + ': grid is not 20x20');
     hqExport.frames[mood] = cfg.grids[0];

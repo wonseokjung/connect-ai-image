@@ -261,7 +261,7 @@ async function main() {
       const r = await W.draw(path.resolve(run), {style: loadStyle(opt('style')), ...common()});
       finish(r);
       for (const p of r.placed) log(`  ${p.platform.padEnd(10)} ${p.marker}`);
-      log(dimmed(`  post.md 에 그림 줄을 넣었어요(원본은 post.before-image.md). 이제 AI 글쓰기 에이전트로 build 를 돌리면 미리보기에 들어가요.`));
+      log(dimmed(`  post.md 에 그림 줄을 넣었어요(원본은 post.before-image.md). 이제 글쓰기 AI 에이전트로 build 를 돌리면 미리보기에 들어가요.`));
       return;
     }
     case 'models': {
